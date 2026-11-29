@@ -57,6 +57,14 @@
         body: op.row.body, created_at: op.row.created_at
       });
     }
+    if (op.t === 'finalist') {
+      return c.from('finalists').upsert({
+        slot: op.row.slot, name_id: op.row.name_id,
+        first_name: op.row.first || '', last_name: op.row.last || '',
+        updated_at: new Date().toISOString()
+      }, { onConflict: 'slot' });
+    }
+    if (op.t === 'unfinalist') return c.from('finalists').delete().eq('slot', op.slot);
     if (op.t === 'name') return c.from('names').upsert(op.row, { onConflict: 'id' });
     if (op.t === 'profile') {
       return c.from('profiles').upsert({ id: op.id, display_name: op.name }, { onConflict: 'id' });
@@ -130,7 +138,8 @@
       selectAll('names', ['id']).then(function (d) { return { data: d }; }),
       c.from('profiles').select('*'),
       c.from('settings').select('*'),
-      selectAll('comments', ['created_at']).then(function (d) { return { data: d }; })
+      selectAll('comments', ['created_at']).then(function (d) { return { data: d }; }),
+      c.from('finalists').select('*').order('slot', { ascending: true })
     ]).then(function (res) {
       var err = res.filter(function (r) { return r.error; })[0];
       if (err) { setStatus('error', err.error.message); return; }
@@ -161,10 +170,13 @@
           else votes[pid][nid] = pend[pid][nid];
         });
       });
+      var finalists = (res[5] && res[5].data ? res[5].data : []).map(function (r) {
+        return { slot: r.slot, name_id: r.name_id, first: r.first_name || '', last: r.last_name || '' };
+      });
       if (S.h && S.h.onRemote) {
         S.h.onRemote({
           votes: votes, custom: custom, profileNames: pnames,
-          settings: settings, comments: comments
+          settings: settings, comments: comments, finalists: finalists
         });
       }
       setStatus('live');
@@ -210,6 +222,7 @@
           .on('postgres_changes', { event: '*', schema: 'public', table: 'profiles' }, nudge)
           .on('postgres_changes', { event: '*', schema: 'public', table: 'settings' }, nudge)
           .on('postgres_changes', { event: '*', schema: 'public', table: 'comments' }, nudge)
+          .on('postgres_changes', { event: '*', schema: 'public', table: 'finalists' }, nudge)
           .subscribe();
       } catch (e) {}
       window.addEventListener('online', sync);
@@ -218,6 +231,8 @@
     pushVote: function (profile, name, verdict) { enqueue({ t: 'vote', profile: profile, name: name, verdict: verdict }); },
     clearVote: function (profile, name) { enqueue({ t: 'vote', profile: profile, name: name, verdict: null }); },
     pushComment: function (row) { enqueue({ t: 'comment', row: row }); },
+    pushFinalist: function (row) { enqueue({ t: 'finalist', row: row }); },
+    clearFinalist: function (slot) { enqueue({ t: 'unfinalist', slot: slot }); },
     pushSettings: function (kv) { enqueue({ t: 'settings', kv: kv }); },
     resetProfile: function (profile) { enqueue({ t: 'reset', profile: profile }); },
     pushName: function (row) { enqueue({ t: 'name', row: row }); },

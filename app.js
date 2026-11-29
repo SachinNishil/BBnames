@@ -13,6 +13,7 @@
     votes: { p1: {}, p2: {} },
     custom: [],
     comments: [],
+    finalists: [],
     shuffle: false,
     seed: 1,
     theme: 'auto'
@@ -40,6 +41,7 @@
       s.profiles = raw.profiles && raw.profiles.length === 2 ? raw.profiles : defaults.profiles.slice();
       s.custom = raw.custom || [];
       s.comments = raw.comments || [];
+      s.finalists = raw.finalists || [];
       s.seed = raw.seed || 1;
       s.theme = raw.theme || 'auto';
       return s;
@@ -138,6 +140,7 @@
     $('#profilePill').classList.toggle('open', settings);
     if (settings) renderProfiles();
     if (v === 'matches') { renderMatchChips(); if (matchesDirty) renderMatches(); }
+    if (v === 'finalists') renderFinalists();
   }
   function goView(v) {
     if (v === currentView) return;
@@ -188,6 +191,8 @@
     if (n.tag === 'world') return 'World roots';
     if (n.tag === 'kerala') return 'Malayalam';
     if (n.tag === 'middle') return 'Middle ground';
+    if (n.tag === 'sinhala') return 'Sinhala';
+    if (n.tag === 'modern') return 'Modern Indian';
     if (n.tag === 'custom') return 'Added by us';
     return '';
   }
@@ -579,7 +584,21 @@
       '<div class="d-label">Your call</div><div class="vote-seg">' + votes + '</div>' +
       '<div class="d-label">' + esc(profileName(theirId)) + '</div>' +
       '<div class="their">' + slotHtml(theirId, theirs) + '<span>' + esc(profileName(theirId) + ' ' + theirWord) + '</span></div>' +
+      '<div class="d-label">Finalists</div>' +
+      (function () {
+        var f = finalistFor(n.id);
+        if (f) return '<button class="btn ghost fin-btn" id="finToggle" data-slot="' + f.slot +
+          '" type="button">Remove from finalists (slot ' + f.slot + ')</button>';
+        if (!freeSlot()) return '<p class="hint">All ten slots are taken. Free one up first.</p>';
+        return '<button class="btn fin-btn" id="finToggle" type="button">Add to finalists</button>';
+      })() +
       '<div class="d-label">Comments</div>' + cmts;
+
+    var ft = $('#finToggle');
+    if (ft) ft.addEventListener('click', function () {
+      if (ft.dataset.slot) removeFinalist(parseInt(ft.dataset.slot, 10));
+      else addFinalist(n.id);
+    });
 
     $$('#detailBody .vote-btn').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -626,6 +645,100 @@
     renderDetail(); renderMatches();
     if ($('#listPanel').hidden === false) renderList();
   });
+
+  /* ---------- finalists ---------- */
+  var MAX_FINALISTS = 10;
+  function finalists() { return state.finalists || (state.finalists = []); }
+  function finalistFor(nameId) {
+    return finalists().filter(function (f) { return f.name_id === nameId; })[0];
+  }
+  function freeSlot() {
+    var taken = {};
+    finalists().forEach(function (f) { taken[f.slot] = true; });
+    for (var i = 1; i <= MAX_FINALISTS; i++) if (!taken[i]) return i;
+    return 0;
+  }
+  function addFinalist(nameId) {
+    if (finalistFor(nameId)) { toast('Already a finalist'); return; }
+    var slot = freeSlot();
+    if (!slot) { toast('All ten slots are taken'); return; }
+    var n = byId(nameId);
+    var row = { slot: slot, name_id: nameId, first: n ? n.name : '', last: '' };
+    finalists().push(row);
+    save();
+    if (window.Sync) Sync.pushFinalist(row);
+    renderFinalists(); renderDetail();
+    toast((n ? n.name : 'Added') + ' is finalist ' + slot);
+  }
+  function removeFinalist(slot) {
+    state.finalists = finalists().filter(function (f) { return f.slot !== slot; });
+    save();
+    if (window.Sync) Sync.clearFinalist(slot);
+    renderFinalists(); renderDetail();
+  }
+  function finalistFullName(f) {
+    return [(f.first || '').trim(), (f.last || '').trim()].filter(Boolean).join(' ');
+  }
+
+  function renderFinalists() {
+    var list = finalists().slice().sort(function (a, b) { return a.slot - b.slot; });
+    var bySlot = {};
+    list.forEach(function (f) { bySlot[f.slot] = f; });
+    var html = '';
+    for (var i = 1; i <= MAX_FINALISTS; i++) {
+      var f = bySlot[i];
+      if (!f) {
+        html += '<div class="slotcard slot-empty"><span class="slot-no">' + i + '</span>' +
+          '<span>Empty. Open a name from Matches and add it here.</span></div>';
+        continue;
+      }
+      var n = byId(f.name_id);
+      var full = finalistFullName(f);
+      html += '<div class="slotcard ' + (n ? n.gender : '') + '">' +
+        '<div class="top"><span class="slot-no">' + i + '</span>' +
+        '<span class="slot-pick"><b>' + esc(n ? n.name : f.first || 'Name') + '</b>' +
+        '<span>' + esc(n ? (n.origin || '') : '') + '</span></span>' +
+        '<button class="slot-rm" data-rmfin="' + i + '" type="button" aria-label="Remove">\u2715</button></div>' +
+        '<div class="slot-fields">' +
+        '<label>First name<input type="text" data-fin="' + i + '" data-part="first" value="' + esc(f.first || '') + '" /></label>' +
+        '<label>Last name<input type="text" data-fin="' + i + '" data-part="last" value="' + esc(f.last || '') + '" /></label>' +
+        '</div>' +
+        (full ? '<div class="slot-full">Reads as <b>' + esc(full) + '</b></div>' : '') +
+        '</div>';
+    }
+    $('#finList').innerHTML = html;
+
+    $$('#finList input[data-fin]').forEach(function (inp) {
+      inp.addEventListener('input', function () {
+        var slot = parseInt(inp.dataset.fin, 10);
+        var f = finalists().filter(function (x) { return x.slot === slot; })[0];
+        if (!f) return;
+        f[inp.dataset.part] = inp.value;
+        save();
+        clearTimeout(inp._t);
+        inp._t = setTimeout(function () {
+          if (window.Sync) Sync.pushFinalist(f);
+          var card = inp.closest('.slotcard');
+          var line = card && card.querySelector('.slot-full');
+          var full = finalistFullName(f);
+          if (line) line.innerHTML = full ? 'Reads as <b>' + esc(full) + '</b>' : '';
+          else if (full) card.insertAdjacentHTML('beforeend', '<div class="slot-full">Reads as <b>' + esc(full) + '</b></div>');
+        }, 500);
+      });
+    });
+    $$('#finList [data-rmfin]').forEach(function (b) {
+      b.addEventListener('click', function () { removeFinalist(parseInt(b.dataset.rmfin, 10)); });
+    });
+
+    var used = finalists().length;
+    $('#finHead').textContent = used ? used + ' of ' + MAX_FINALISTS + ' chosen' : 'Finalists';
+    $('#finSub').textContent = used
+      ? 'Write each one out in full to hear how it sits.'
+      : 'Ten slots. Open a name from Matches and add it here.';
+    var bd = $('#finBadge');
+    bd.hidden = used === 0;
+    bd.textContent = used;
+  }
 
   /* ---------- version history ---------- */
   function appVersion() {
@@ -696,10 +809,23 @@
       lines.push([n.name, n.gender, n.origin || '', n.meaning || '', n.tag || '', a, b,
         (liked(a) && liked(b)) ? 'yes' : '', starCount(n) || '', cs]);
     });
+    lines.push([]);
+    lines.push(['FINALISTS']);
+    finalistsCsv().forEach(function (r) { lines.push(r); });
     return lines.map(function (r) {
       return r.map(function (c) { return '"' + String(c).replace(/"/g, '""') + '"'; }).join(',');
     }).join('\n');
   }
+  function finalistsCsv() {
+    var rows = [['Slot', 'Name', 'First name', 'Last name', 'Full name', 'Origin', 'Meaning']];
+    finalists().slice().sort(function (a, b) { return a.slot - b.slot; }).forEach(function (f) {
+      var n = byId(f.name_id) || {};
+      rows.push([f.slot, n.name || '', f.first || '', f.last || '', finalistFullName(f),
+        n.origin || '', n.meaning || '']);
+    });
+    return rows;
+  }
+
   function download() {
     var blob = new Blob([csv()], { type: 'text/csv;charset=utf-8;' });
     var a = document.createElement('a');
@@ -795,7 +921,7 @@
   });
   $('#btnExport').addEventListener('click', download);
   $('#btnWipe').addEventListener('click', function () {
-    if (!confirm('This clears both profiles, their swipes, comments and any names you added, on this phone. Continue?')) return;
+    if (!confirm('This clears both profiles, their swipes, comments, finalists and any names you added, on this phone. Continue?')) return;
     localStorage.removeItem(KEY);
     state = JSON.parse(JSON.stringify(defaults));
     undoStack = []; save(); boot(); toast('All data cleared');
@@ -875,6 +1001,14 @@
     state.custom = d.custom || [];
     invalidateOrder();
     if (d.comments) state.comments = d.comments;
+    if (d.finalists) {
+      var editing = document.activeElement;
+      if (!(editing && editing.dataset && editing.dataset.fin)) {
+        state.finalists = d.finalists;
+        if (currentView === 'finalists') renderFinalists();
+        else { var bd = $('#finBadge'); bd.hidden = !d.finalists.length; bd.textContent = d.finalists.length; }
+      }
+    }
     if (d.profileNames) {
       state.profiles.forEach(function (p) {
         if (d.profileNames[p.id]) p.name = d.profileNames[p.id];
@@ -960,7 +1094,7 @@
     $('#versionLine').textContent = 'Name Swipe v' + appVersion();
     $$('#genderSeg .seg-btn').forEach(function (x) { x.classList.toggle('is-active', x.dataset.g === state.gender); });
     renderPill(); renderProfiles(); buildPool(); renderDeck();
-    renderMatchChips(); renderMatches();
+    renderMatchChips(); renderMatches(); renderFinalists();
     setView('swipe');
   }
   try { history.replaceState({ n: 0 }, ''); } catch (e) {}

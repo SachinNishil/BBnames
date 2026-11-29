@@ -1,4 +1,11 @@
-# Upload batch 2026-11-28
+# Upload batch 2026-11-29
+
+## TO PUSH TO SUPABASE
+
+Run each of these in Supabase: SQL Editor > New query > paste > Run.
+Then tick it off in `Core/supabase/APPLIED.md`.
+
+- `supabase/migrate-v1.10.sql`
 
 ## To push to GitHub
 

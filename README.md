@@ -31,7 +31,7 @@ and iOS Safari offers "Add to Home Screen".
 | `data/changelog.js` | Version history, newest first; the app reads the current version from it |
 | `sync.js` | Supabase sync: queue, push, pull, live updates |
 
-v1.4 through v1.9.1 need no migration.
+v1.4 through v1.9.1 need no migration. v1.10 does: `supabase/migrate-v1.10.sql`.
 
 ## Shipping a version
 
@@ -79,11 +79,13 @@ Every name carries a `tag`:
 - `world` — rooted outside India but easy on an Indian tongue, terracotta badge
 - `kerala` — Malayalam rooted, including Mappila and Christian Kerala names, green badge
 - `middle` — interfaith middle ground, Asian roots with Indian elements, sand badge
+- `sinhala` — Sinhala, the everyday Sri Lankan register, lilac badge
+- `modern` — short contemporary Indian names, pale green badge
 - `custom` — added from inside the app
 
 Boys render blue, girls render pink, everywhere in the app.
 
-As of v1.9 the deck holds 905 names: 451 boys and 454 girls. Beyond Sanskrit and
+As of v1.10 the deck holds 1105 names: 651 boys and 454 girls. Beyond Sanskrit and
 Tamil it draws on Malayalam, Kannada, Telugu, Bengali, Odia, Marathi, Gujarati,
 Punjabi, Kashmiri, Assamese, Naga, Ladakhi and Himachali, plus Persian and
 Arabic as they are used in India. 55 of them are place names, rivers, valleys,
@@ -122,6 +124,22 @@ See `SETUP-SYNC.md` to turn sync on.
 ## Keyboard
 
 Right arrow likes, left arrow passes, up arrow super likes, down arrow undoes.
+
+## Finalists
+
+Three tabs now: Swipe, Matches, Finalists. The Finalists module holds ten
+slots. Open any name from Matches and the detail panel offers to add it; each
+slot then carries an editable first name, prefilled with the chosen name, and a
+last name you type. The full name is shown back underneath as you type.
+
+Slots live in the `finalists` table and are shared, so one of you filling a slot
+fills it on the other phone. They are in the CSV export as well, in their own
+section at the bottom.
+
+One trap worth recording: the empty slot card originally used the class `empty`,
+which already belonged to the swipe deck's end-of-deck panel and carries
+`position: absolute`. Every slot stacked on top of the others. The slot class is
+now `slot-empty`, and the deck's rules are scoped under `.deck-wrap`.
 
 ## Navigation
 
