@@ -7239,5 +7239,1605 @@ window.NAMES = [
 "origin": "Sanskrit / Hindi",
 "meaning": "Water",
 "tag": "middle"
+},
+{
+"id": "chamath-boy",
+"name": "Chamath",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Of a calm and settled mind",
+"tag": "sinhala"
+},
+{
+"id": "chamara-boy",
+"name": "Chamara",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The ceremonial fan of honour",
+"tag": "sinhala"
+},
+{
+"id": "chathura-boy",
+"name": "Chathura",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Clever, quick witted",
+"tag": "sinhala"
+},
+{
+"id": "chanaka-boy",
+"name": "Chanaka",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Wise; after the ancient strategist",
+"tag": "sinhala"
+},
+{
+"id": "charith-boy",
+"name": "Charith",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Of good character",
+"tag": "sinhala"
+},
+{
+"id": "dasun-boy",
+"name": "Dasun",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Vision, sight",
+"tag": "sinhala"
+},
+{
+"id": "dilshan-boy",
+"name": "Dilshan",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Of the heart",
+"tag": "sinhala"
+},
+{
+"id": "duminda-boy",
+"name": "Duminda",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Lord of the smoke clouds",
+"tag": "sinhala"
+},
+{
+"id": "gayan-boy",
+"name": "Gayan",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Song",
+"tag": "sinhala"
+},
+{
+"id": "hasitha-boy",
+"name": "Hasitha",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Smiling",
+"tag": "sinhala"
+},
+{
+"id": "heshan-boy",
+"name": "Heshan",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "isuru-boy",
+"name": "Isuru",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Prosperity, fortune",
+"tag": "sinhala"
+},
+{
+"id": "janith-boy",
+"name": "Janith",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Born of, brought forth",
+"tag": "sinhala"
+},
+{
+"id": "kasun-boy",
+"name": "Kasun",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Gold",
+"tag": "sinhala"
+},
+{
+"id": "kavinda-boy",
+"name": "Kavinda",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Lord of poets",
+"tag": "sinhala"
+},
+{
+"id": "kalana-boy",
+"name": "Kalana",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Of the age, of the time",
+"tag": "sinhala"
+},
+{
+"id": "lahiru-boy",
+"name": "Lahiru",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The sun",
+"tag": "sinhala"
+},
+{
+"id": "madhawa-boy",
+"name": "Madhawa",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Of the spring season",
+"tag": "sinhala"
+},
+{
+"id": "malith-boy",
+"name": "Malith",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Of flowers",
+"tag": "sinhala"
+},
+{
+"id": "nuwan-boy",
+"name": "Nuwan",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "New",
+"tag": "sinhala"
+},
+{
+"id": "nipun-boy",
+"name": "Nipun",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Skilled, expert",
+"tag": "sinhala"
+},
+{
+"id": "oshada-boy",
+"name": "Oshada",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A healing herb",
+"tag": "sinhala"
+},
+{
+"id": "pasindu-boy",
+"name": "Pasindu",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "One who praises",
+"tag": "sinhala"
+},
+{
+"id": "ravindu-boy",
+"name": "Ravindu",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Lord of the sun",
+"tag": "sinhala"
+},
+{
+"id": "rusiru-boy",
+"name": "Rusiru",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Beauty, splendour",
+"tag": "sinhala"
+},
+{
+"id": "sahan-boy",
+"name": "Sahan",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Patience; also a bird",
+"tag": "sinhala"
+},
+{
+"id": "sampath-boy",
+"name": "Sampath",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Wealth, abundance",
+"tag": "sinhala"
+},
+{
+"id": "sanjula-boy",
+"name": "Sanjula",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Decorated, adorned",
+"tag": "sinhala"
+},
+{
+"id": "sasindu-boy",
+"name": "Sasindu",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The moon",
+"tag": "sinhala"
+},
+{
+"id": "shehan-boy",
+"name": "Shehan",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "supun-boy",
+"name": "Supun",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Complete, whole",
+"tag": "sinhala"
+},
+{
+"id": "tharindu-boy",
+"name": "Tharindu",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The moon",
+"tag": "sinhala"
+},
+{
+"id": "thilina-boy",
+"name": "Thilina",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "thisara-boy",
+"name": "Thisara",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A swan",
+"tag": "sinhala"
+},
+{
+"id": "udara-boy",
+"name": "Udara",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Generous, noble",
+"tag": "sinhala"
+},
+{
+"id": "vimukthi-boy",
+"name": "Vimukthi",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Liberation, release",
+"tag": "sinhala"
+},
+{
+"id": "yasiru-boy",
+"name": "Yasiru",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Fortunate",
+"tag": "sinhala"
+},
+{
+"id": "akila-boy",
+"name": "Akila",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The whole, the entire",
+"tag": "sinhala"
+},
+{
+"id": "amila-boy",
+"name": "Amila",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Priceless",
+"tag": "sinhala"
+},
+{
+"id": "anuk-boy",
+"name": "Anuk",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern short Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "arosh-boy",
+"name": "Arosh",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "ashen-boy",
+"name": "Ashen",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "binura-boy",
+"name": "Binura",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "buddhika-boy",
+"name": "Buddhika",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Of wisdom, of the awakened",
+"tag": "sinhala"
+},
+{
+"id": "chamika-boy",
+"name": "Chamika",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "damith-boy",
+"name": "Damith",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "One who restrains himself",
+"tag": "sinhala"
+},
+{
+"id": "danuka-boy",
+"name": "Danuka",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "An archer",
+"tag": "sinhala"
+},
+{
+"id": "dulaj-boy",
+"name": "Dulaj",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Born of sweetness",
+"tag": "sinhala"
+},
+{
+"id": "eranga-boy",
+"name": "Eranga",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "gihan-boy",
+"name": "Gihan",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The world",
+"tag": "sinhala"
+},
+{
+"id": "hirun-boy",
+"name": "Hirun",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The sun",
+"tag": "sinhala"
+},
+{
+"id": "imesh-boy",
+"name": "Imesh",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "induwara-boy",
+"name": "Induwara",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The blue water lily",
+"tag": "sinhala"
+},
+{
+"id": "janaka-boy",
+"name": "Janaka",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Father; one who begets",
+"tag": "sinhala"
+},
+{
+"id": "kaveesha-boy",
+"name": "Kaveesha",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Lord of poets",
+"tag": "sinhala"
+},
+{
+"id": "kelum-boy",
+"name": "Kelum",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "kusal-boy",
+"name": "Kusal",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Merit, skilful action",
+"tag": "sinhala"
+},
+{
+"id": "lakshitha-boy",
+"name": "Lakshitha",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Marked out, distinguished",
+"tag": "sinhala"
+},
+{
+"id": "lasith-boy",
+"name": "Lasith",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Graceful",
+"tag": "sinhala"
+},
+{
+"id": "mahela-boy",
+"name": "Mahela",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "menuka-boy",
+"name": "Menuka",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "minura-boy",
+"name": "Minura",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "nadun-boy",
+"name": "Nadun",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The burmese ebony tree",
+"tag": "sinhala"
+},
+{
+"id": "navod-boy",
+"name": "Navod",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "New, fresh",
+"tag": "sinhala"
+},
+{
+"id": "nethum-boy",
+"name": "Nethum",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Of the eyes",
+"tag": "sinhala"
+},
+{
+"id": "pamod-boy",
+"name": "Pamod",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Delight",
+"tag": "sinhala"
+},
+{
+"id": "pasan-boy",
+"name": "Pasan",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Praise",
+"tag": "sinhala"
+},
+{
+"id": "piumal-boy",
+"name": "Piumal",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Flowers in bloom",
+"tag": "sinhala"
+},
+{
+"id": "prabath-boy",
+"name": "Prabath",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The first light of morning",
+"tag": "sinhala"
+},
+{
+"id": "ranga-boy",
+"name": "Ranga",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Colour; the stage",
+"tag": "sinhala"
+},
+{
+"id": "rashmika-boy",
+"name": "Rashmika",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A ray of light",
+"tag": "sinhala"
+},
+{
+"id": "roshen-boy",
+"name": "Roshen",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Bright, luminous",
+"tag": "sinhala"
+},
+{
+"id": "sadaru-boy",
+"name": "Sadaru",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Respectful, courteous",
+"tag": "sinhala"
+},
+{
+"id": "sajith-boy",
+"name": "Sajith",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Born with grace",
+"tag": "sinhala"
+},
+{
+"id": "sanka-boy",
+"name": "Sanka",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A conch shell",
+"tag": "sinhala"
+},
+{
+"id": "senal-boy",
+"name": "Senal",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "senuth-boy",
+"name": "Senuth",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "shanaka-boy",
+"name": "Shanaka",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "An ancient name of the island",
+"tag": "sinhala"
+},
+{
+"id": "sithum-boy",
+"name": "Sithum",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Of the heart, of thought",
+"tag": "sinhala"
+},
+{
+"id": "suneth-boy",
+"name": "Suneth",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "One with lovely eyes",
+"tag": "sinhala"
+},
+{
+"id": "tharaka-boy",
+"name": "Tharaka",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A star",
+"tag": "sinhala"
+},
+{
+"id": "thamindu-boy",
+"name": "Thamindu",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "thenuka-boy",
+"name": "Thenuka",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "vinuk-boy",
+"name": "Vinuk",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern short Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "vishwa-boy",
+"name": "Vishwa",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The universe",
+"tag": "sinhala"
+},
+{
+"id": "yasas-boy",
+"name": "Yasas",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Fame, renown",
+"tag": "sinhala"
+},
+{
+"id": "yohan-boy",
+"name": "Yohan",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Widely used in Sri Lanka",
+"tag": "sinhala"
+},
+{
+"id": "dhanuk-boy",
+"name": "Dhanuk",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "An archer's bow",
+"tag": "sinhala"
+},
+{
+"id": "nimesh-boy",
+"name": "Nimesh",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A moment, a blink",
+"tag": "sinhala"
+},
+{
+"id": "oshan-boy",
+"name": "Oshan",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "pulindu-boy",
+"name": "Pulindu",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "sadun-boy",
+"name": "Sadun",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Joy",
+"tag": "sinhala"
+},
+{
+"id": "salinda-boy",
+"name": "Salinda",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Of the sea",
+"tag": "sinhala"
+},
+{
+"id": "samitha-boy",
+"name": "Samitha",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Gathered, assembled",
+"tag": "sinhala"
+},
+{
+"id": "sanuja-boy",
+"name": "Sanuja",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Born of goodness",
+"tag": "sinhala"
+},
+{
+"id": "sasanka-boy",
+"name": "Sasanka",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "The moon",
+"tag": "sinhala"
+},
+{
+"id": "sathsara-boy",
+"name": "Sathsara",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Of true essence",
+"tag": "sinhala"
+},
+{
+"id": "shamika-boy",
+"name": "Shamika",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Peaceful",
+"tag": "sinhala"
+},
+{
+"id": "sineth-boy",
+"name": "Sineth",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "Affection",
+"tag": "sinhala"
+},
+{
+"id": "tharusha-boy",
+"name": "Tharusha",
+"gender": "boy",
+"origin": "Sinhala",
+"meaning": "A modern Sri Lankan name",
+"tag": "sinhala"
+},
+{
+"id": "aarit-boy",
+"name": "Aarit",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "One who seeks the right direction",
+"tag": "modern"
+},
+{
+"id": "aaryan-boy",
+"name": "Aaryan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Noble, worthy",
+"tag": "modern"
+},
+{
+"id": "abeer-boy",
+"name": "Abeer",
+"gender": "boy",
+"origin": "Modern Indian / Arabic",
+"meaning": "Fragrance; the coloured powder of spring",
+"tag": "modern"
+},
+{
+"id": "adhrit-boy",
+"name": "Adhrit",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "One who holds up, a supporter",
+"tag": "modern"
+},
+{
+"id": "airav-boy",
+"name": "Airav",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "From Airavata, the white elephant of the clouds",
+"tag": "modern"
+},
+{
+"id": "akshath-boy",
+"name": "Akshath",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Unbroken, whole",
+"tag": "modern"
+},
+{
+"id": "amay-boy",
+"name": "Amay",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Boundless; without measure",
+"tag": "modern"
+},
+{
+"id": "anvay-boy",
+"name": "Anvay",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Connection, lineage",
+"tag": "modern"
+},
+{
+"id": "arham-boy",
+"name": "Arham",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Worthy of respect",
+"tag": "modern"
+},
+{
+"id": "arjith-boy",
+"name": "Arjith",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Earned, well deserved",
+"tag": "modern"
+},
+{
+"id": "arnesh-boy",
+"name": "Arnesh",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Lord of the sea",
+"tag": "modern"
+},
+{
+"id": "arvik-boy",
+"name": "Arvik",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern coinage; brave and bright",
+"tag": "modern"
+},
+{
+"id": "aryav-boy",
+"name": "Aryav",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Noble one",
+"tag": "modern"
+},
+{
+"id": "ashwath-boy",
+"name": "Ashwath",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "The sacred fig; enduring",
+"tag": "modern"
+},
+{
+"id": "avaneesh-boy",
+"name": "Avaneesh",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Lord of the earth",
+"tag": "modern"
+},
+{
+"id": "ayush-boy",
+"name": "Ayush",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Long life",
+"tag": "modern"
+},
+{
+"id": "bhavik-boy",
+"name": "Bhavik",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Cheerful; full of feeling",
+"tag": "modern"
+},
+{
+"id": "daivik-boy",
+"name": "Daivik",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "By grace; of the divine",
+"tag": "modern"
+},
+{
+"id": "devansh-boy",
+"name": "Devansh",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A part of the divine",
+"tag": "modern"
+},
+{
+"id": "dhairya-boy",
+"name": "Dhairya",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Steadiness, patience",
+"tag": "modern"
+},
+{
+"id": "divyansh-boy",
+"name": "Divyansh",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A fragment of light",
+"tag": "modern"
+},
+{
+"id": "evaan-boy",
+"name": "Evaan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern coinage; full of life",
+"tag": "modern"
+},
+{
+"id": "gaurik-boy",
+"name": "Gaurik",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Fair, radiant",
+"tag": "modern"
+},
+{
+"id": "granth-boy",
+"name": "Granth",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A book, a bound volume",
+"tag": "modern"
+},
+{
+"id": "harin-boy",
+"name": "Harin",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A deer; also green",
+"tag": "modern"
+},
+{
+"id": "havish-boy",
+"name": "Havish",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "An offering made with care",
+"tag": "modern"
+},
+{
+"id": "hemang-boy",
+"name": "Hemang",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Golden limbed",
+"tag": "modern"
+},
+{
+"id": "hiyaan-boy",
+"name": "Hiyaan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Full of heart",
+"tag": "modern"
+},
+{
+"id": "ihaan-boy",
+"name": "Ihaan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Full of expectation",
+"tag": "modern"
+},
+{
+"id": "ishir-boy",
+"name": "Ishir",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Strong, lively",
+"tag": "modern"
+},
+{
+"id": "jaiveer-boy",
+"name": "Jaiveer",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Victorious and brave",
+"tag": "modern"
+},
+{
+"id": "jivin-boy",
+"name": "Jivin",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Full of life",
+"tag": "modern"
+},
+{
+"id": "kairav-boy",
+"name": "Kairav",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "The white lotus that opens at night",
+"tag": "modern"
+},
+{
+"id": "kanishk-boy",
+"name": "Kanishk",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Small, precious; an ancient king",
+"tag": "modern"
+},
+{
+"id": "kavyan-boy",
+"name": "Kavyan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Of poetry",
+"tag": "modern"
+},
+{
+"id": "kriyan-boy",
+"name": "Kriyan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "One who acts",
+"tag": "modern"
+},
+{
+"id": "laksh-boy",
+"name": "Laksh",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Aim, target",
+"tag": "modern"
+},
+{
+"id": "lavith-boy",
+"name": "Lavith",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern coinage",
+"tag": "modern"
+},
+{
+"id": "madhav-boy",
+"name": "Madhav",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Of the spring",
+"tag": "modern"
+},
+{
+"id": "mahir-boy",
+"name": "Mahir",
+"gender": "boy",
+"origin": "Modern Indian / Arabic",
+"meaning": "Skilled, expert",
+"tag": "modern"
+},
+{
+"id": "manit-boy",
+"name": "Manit",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Respected",
+"tag": "modern"
+},
+{
+"id": "mihir-boy",
+"name": "Mihir",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "The sun",
+"tag": "modern"
+},
+{
+"id": "mohit-boy",
+"name": "Mohit",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Enchanted",
+"tag": "modern"
+},
+{
+"id": "naksh-boy",
+"name": "Naksh",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A map; a feature of the face",
+"tag": "modern"
+},
+{
+"id": "navit-boy",
+"name": "Navit",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "New, fresh",
+"tag": "modern"
+},
+{
+"id": "neev-boy",
+"name": "Neev",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A foundation",
+"tag": "modern"
+},
+{
+"id": "niraj-boy",
+"name": "Niraj",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "The lotus; born of water",
+"tag": "modern"
+},
+{
+"id": "pranith-boy",
+"name": "Pranith",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Well led, guided",
+"tag": "modern"
+},
+{
+"id": "prithvik-boy",
+"name": "Prithvik",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Of the earth",
+"tag": "modern"
+},
+{
+"id": "raghav-boy",
+"name": "Raghav",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Of the line of Raghu",
+"tag": "modern"
+},
+{
+"id": "reyaan-boy",
+"name": "Reyaan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Sweet basil; a door of paradise",
+"tag": "modern"
+},
+{
+"id": "rishaan-boy",
+"name": "Rishaan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Good natured, kind",
+"tag": "modern"
+},
+{
+"id": "rivan-boy",
+"name": "Rivan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern coinage; bright",
+"tag": "modern"
+},
+{
+"id": "rohak-boy",
+"name": "Rohak",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Rising, ascending",
+"tag": "modern"
+},
+{
+"id": "sahir-boy",
+"name": "Sahir",
+"gender": "boy",
+"origin": "Modern Indian / Arabic",
+"meaning": "One who stays awake; enchanting",
+"tag": "modern"
+},
+{
+"id": "sanay-boy",
+"name": "Sanay",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern coinage; gift",
+"tag": "modern"
+},
+{
+"id": "sarvin-boy",
+"name": "Sarvin",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern coinage",
+"tag": "modern"
+},
+{
+"id": "shivansh-boy",
+"name": "Shivansh",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A part of the auspicious",
+"tag": "modern"
+},
+{
+"id": "shreyan-boy",
+"name": "Shreyan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "The better path",
+"tag": "modern"
+},
+{
+"id": "sidak-boy",
+"name": "Sidak",
+"gender": "boy",
+"origin": "Modern Indian / Punjabi",
+"meaning": "Faith, conviction",
+"tag": "modern"
+},
+{
+"id": "taarush-boy",
+"name": "Taarush",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Conqueror; a small plant",
+"tag": "modern"
+},
+{
+"id": "tarak-boy",
+"name": "Tarak",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A star; one who carries you across",
+"tag": "modern"
+},
+{
+"id": "trivan-boy",
+"name": "Trivan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern coinage",
+"tag": "modern"
+},
+{
+"id": "udit-boy",
+"name": "Udit",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Risen",
+"tag": "modern"
+},
+{
+"id": "vaibhav-boy",
+"name": "Vaibhav",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Grandeur, abundance",
+"tag": "modern"
+},
+{
+"id": "varin-boy",
+"name": "Varin",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Gifts, bounty",
+"tag": "modern"
+},
+{
+"id": "vedansh-boy",
+"name": "Vedansh",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A part of knowledge",
+"tag": "modern"
+},
+{
+"id": "vihas-boy",
+"name": "Vihas",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Cheerful",
+"tag": "modern"
+},
+{
+"id": "viraj-boy",
+"name": "Viraj",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Splendour; one who shines",
+"tag": "modern"
+},
+{
+"id": "abeerav-boy",
+"name": "Abeerav",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern coinage",
+"tag": "modern"
+},
+{
+"id": "advith-boy",
+"name": "Advith",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Without a second; unique",
+"tag": "modern"
+},
+{
+"id": "agrim-boy",
+"name": "Agrim",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "First, foremost",
+"tag": "modern"
+},
+{
+"id": "ahil-boy",
+"name": "Ahil",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A prince; the whole",
+"tag": "modern"
+},
+{
+"id": "akshit-boy",
+"name": "Akshit",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Permanent, that which does not perish",
+"tag": "modern"
+},
+{
+"id": "anvit-boy",
+"name": "Anvit",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Connected, understood",
+"tag": "modern"
+},
+{
+"id": "arnik-boy",
+"name": "Arnik",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern coinage",
+"tag": "modern"
+},
+{
+"id": "aryan-boy",
+"name": "Aryan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Noble",
+"tag": "modern"
+},
+{
+"id": "atreya-boy",
+"name": "Atreya",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Of the sage Atri; receptacle of glory",
+"tag": "modern"
+},
+{
+"id": "avi-boy",
+"name": "Avi",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "The sun; air",
+"tag": "modern"
+},
+{
+"id": "devik-boy",
+"name": "Devik",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "By grace",
+"tag": "modern"
+},
+{
+"id": "dhaval-boy",
+"name": "Dhaval",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Dazzling white",
+"tag": "modern"
+},
+{
+"id": "ekansh-boy",
+"name": "Ekansh",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A whole part; one portion",
+"tag": "modern"
+},
+{
+"id": "gyan-boy",
+"name": "Gyan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Knowledge",
+"tag": "modern"
+},
+{
+"id": "hriday-boy",
+"name": "Hriday",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "The heart",
+"tag": "modern"
+},
+{
+"id": "ishaan-boy",
+"name": "Ishaan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "The sun; the north east",
+"tag": "modern"
+},
+{
+"id": "jayin-boy",
+"name": "Jayin",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Victorious",
+"tag": "modern"
+},
+{
+"id": "kavan-boy",
+"name": "Kavan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Water; a poem",
+"tag": "modern"
+},
+{
+"id": "lakshay-boy",
+"name": "Lakshay",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A target, an aim",
+"tag": "modern"
+},
+{
+"id": "pratham-boy",
+"name": "Pratham",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "The first",
+"tag": "modern"
+},
+{
+"id": "samarjit-boy",
+"name": "Samarjit",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Victor in the field",
+"tag": "modern"
+},
+{
+"id": "shanay-boy",
+"name": "Shanay",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Of the planet Saturn; steady",
+"tag": "modern"
+},
+{
+"id": "tanay-boy",
+"name": "Tanay",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A son",
+"tag": "modern"
+},
+{
+"id": "utkarsh-boy",
+"name": "Utkarsh",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Advancement, rising",
+"tag": "modern"
+},
+{
+"id": "yug-boy",
+"name": "Yug",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "An age, an era",
+"tag": "modern"
+},
+{
+"id": "zorav-boy",
+"name": "Zorav",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern short form; powerful",
+"tag": "modern"
+},
+{
+"id": "aadi-boy",
+"name": "Aadi",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "The beginning",
+"tag": "modern"
+},
+{
+"id": "dhruvin-boy",
+"name": "Dhruvin",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Constant, firm",
+"tag": "modern"
+},
+{
+"id": "hridaan-boy",
+"name": "Hridaan",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "Great hearted; a gift of the heart",
+"tag": "modern"
+},
+{
+"id": "krishiv-boy",
+"name": "Krishiv",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern coinage",
+"tag": "modern"
+},
+{
+"id": "parin-boy",
+"name": "Parin",
+"gender": "boy",
+"origin": "Modern Indian",
+"meaning": "A modern coinage",
+"tag": "modern"
 }
 ];

@@ -3,6 +3,19 @@
    CACHE string in sw.js together. */
 window.CHANGELOG = [
 {
+  "version": "1.10.0",
+  "date": "2026-11-29",
+  "title": "Finalists, and 200 more boys' names",
+  "changes": [
+    "New Finalists module, third tab along the bottom. Ten slots. Open any name from Matches and add it, then write out the first name and the surname so you can see the whole thing as it would be written on a form.",
+    "Each slot shows the full name back to you as you type it. Finalists are shared, so a slot one of you fills appears on the other phone.",
+    "Finalists are in the CSV export too, in their own section at the bottom.",
+    "100 Sinhala names for boys, from the everyday Sri Lankan register: Kasun, Lahiru, Tharindu, Isuru, Sadun, Vihanga, Induwara.",
+    "100 modern Indian boys' names, the short contemporary kind: Kairav, Laksh, Naksh, Neev, Viraj, Reyansh, Hridaan.",
+    "Both have their own filter in the full list. The deck now holds 1105 names, 651 boys and 454 girls."
+  ]
+},
+{
   "version": "1.9.1",
   "date": "2026-11-28",
   "title": "The real cause of the repeating names",
