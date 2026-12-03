@@ -3,6 +3,19 @@
    CACHE string in sw.js together. */
 window.CHANGELOG = [
 {
+  "version": "1.11.0",
+  "date": "2026-12-03",
+  "title": "Finalists by gender, one filter for everything, 300 Dravidian names",
+  "changes": [
+    "Adding a finalist now asks whether the name is the first name or the last name, and fills that side of the slot for you. The slot shows which side it was chosen as.",
+    "Finalists are split by gender: ten slots for boys and ten for girls. With Both selected you see all twenty, grouped.",
+    "The Boys, Girls, Both control at the top is now global. It drives the deck, the matches, the finalists and the full name list together. The list no longer has its own gender chips, since that was the inconsistency.",
+    "300 Dravidian boys' names, all Sanskrit or Indian rooted, in three new categories of 100 each: traditional, modern contemporary, and international. Every one of the 300 begins with D, K, H, N, S, T, R or V.",
+    "Traditional runs to the classical and temple register: Kathiresan, Senguttuvan, Nedumaran, Tholkappian, Velayutham. Modern is the short current register: Dhanvin, Nithish, Tharshan, Rudhran, Visakan. International keeps to names that travel: Dev, Kavi, Nayan, Tej, Ravi, Vel.",
+    "The deck now holds 1405 names, 951 boys and 454 girls."
+  ]
+},
+{
   "version": "1.10.0",
   "date": "2026-11-29",
   "title": "Finalists, and 200 more boys' names",

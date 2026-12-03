@@ -59,12 +59,15 @@
     }
     if (op.t === 'finalist') {
       return c.from('finalists').upsert({
-        slot: op.row.slot, name_id: op.row.name_id,
+        gender: op.row.gender, slot: op.row.slot, name_id: op.row.name_id,
+        role: op.row.role || 'first',
         first_name: op.row.first || '', last_name: op.row.last || '',
         updated_at: new Date().toISOString()
-      }, { onConflict: 'slot' });
+      }, { onConflict: 'gender,slot' });
     }
-    if (op.t === 'unfinalist') return c.from('finalists').delete().eq('slot', op.slot);
+    if (op.t === 'unfinalist') {
+      return c.from('finalists').delete().eq('gender', op.gender).eq('slot', op.slot);
+    }
     if (op.t === 'name') return c.from('names').upsert(op.row, { onConflict: 'id' });
     if (op.t === 'profile') {
       return c.from('profiles').upsert({ id: op.id, display_name: op.name }, { onConflict: 'id' });
@@ -171,7 +174,8 @@
         });
       });
       var finalists = (res[5] && res[5].data ? res[5].data : []).map(function (r) {
-        return { slot: r.slot, name_id: r.name_id, first: r.first_name || '', last: r.last_name || '' };
+        return { gender: r.gender || 'boy', slot: r.slot, name_id: r.name_id,
+                 role: r.role || 'first', first: r.first_name || '', last: r.last_name || '' };
       });
       if (S.h && S.h.onRemote) {
         S.h.onRemote({
@@ -232,7 +236,7 @@
     clearVote: function (profile, name) { enqueue({ t: 'vote', profile: profile, name: name, verdict: null }); },
     pushComment: function (row) { enqueue({ t: 'comment', row: row }); },
     pushFinalist: function (row) { enqueue({ t: 'finalist', row: row }); },
-    clearFinalist: function (slot) { enqueue({ t: 'unfinalist', slot: slot }); },
+    clearFinalist: function (gender, slot) { enqueue({ t: 'unfinalist', gender: gender, slot: slot }); },
     pushSettings: function (kv) { enqueue({ t: 'settings', kv: kv }); },
     resetProfile: function (profile) { enqueue({ t: 'reset', profile: profile }); },
     pushName: function (row) { enqueue({ t: 'name', row: row }); },

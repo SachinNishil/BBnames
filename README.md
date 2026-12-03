@@ -31,7 +31,7 @@ and iOS Safari offers "Add to Home Screen".
 | `data/changelog.js` | Version history, newest first; the app reads the current version from it |
 | `sync.js` | Supabase sync: queue, push, pull, live updates |
 
-v1.4 through v1.9.1 need no migration. v1.10 does: `supabase/migrate-v1.10.sql`.
+v1.4 through v1.9.1 need no migration. v1.11 does: `supabase/migrate-v1.11.sql`.
 
 ## Shipping a version
 
@@ -81,11 +81,17 @@ Every name carries a `tag`:
 - `middle` — interfaith middle ground, Asian roots with Indian elements, sand badge
 - `sinhala` — Sinhala, the everyday Sri Lankan register, lilac badge
 - `modern` — short contemporary Indian names, pale green badge
+- `drav-trad` — traditional Dravidian, the classical and temple register
+- `drav-modern` — modern contemporary Dravidian
+- `drav-intl` — Dravidian names that travel internationally
 - `custom` — added from inside the app
 
 Boys render blue, girls render pink, everywhere in the app.
 
-As of v1.10 the deck holds 1105 names: 651 boys and 454 girls. Beyond Sanskrit and
+As of v1.11 the deck holds 1405 names: 951 boys and 454 girls.
+
+The three Dravidian categories are 100 each, all Sanskrit or Indian rooted, and
+every one of the 300 begins with D, K, H, N, S, T, R or V. Beyond Sanskrit and
 Tamil it draws on Malayalam, Kannada, Telugu, Bengali, Odia, Marathi, Gujarati,
 Punjabi, Kashmiri, Assamese, Naga, Ladakhi and Himachali, plus Persian and
 Arabic as they are used in India. 55 of them are place names, rivers, valleys,
@@ -125,16 +131,25 @@ See `SETUP-SYNC.md` to turn sync on.
 
 Right arrow likes, left arrow passes, up arrow super likes, down arrow undoes.
 
+## One filter for everything
+
+The Boys / Girls / Both control in the top bar is global. It drives the deck,
+the matches list, the finalists and the full name list. Nothing has its own
+gender filter any more; the list used to, and that was the inconsistency.
+
 ## Finalists
 
-Three tabs now: Swipe, Matches, Finalists. The Finalists module holds ten
-slots. Open any name from Matches and the detail panel offers to add it; each
-slot then carries an editable first name, prefilled with the chosen name, and a
-last name you type. The full name is shown back underneath as you type.
+Three tabs: Swipe, Matches, Finalists. Ten slots for boys and ten for girls,
+keyed in the database by `(gender, slot)`. With Both selected all twenty show,
+grouped by gender.
 
-Slots live in the `finalists` table and are shared, so one of you filling a slot
-fills it on the other phone. They are in the CSV export as well, in their own
-section at the bottom.
+Adding one asks whether the name is the first name or the last name, and fills
+that side of the slot. The slot keeps that choice in `role` and shows it as a
+small badge, so you can tell at a glance which half was the pick. Both fields
+stay editable, and the full name is read back underneath as you type.
+
+Slots are shared, so one of you filling a slot fills it on the other phone, and
+they are in the CSV export in their own section.
 
 One trap worth recording: the empty slot card originally used the class `empty`,
 which already belonged to the swipe deck's end-of-deck panel and carries

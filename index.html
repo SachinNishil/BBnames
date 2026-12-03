@@ -147,8 +147,6 @@
     <input type="search" id="search" placeholder="Search name, origin or meaning" />
     <div class="chips" id="chips">
       <button class="chip is-active" data-f="all" type="button">All</button>
-      <button class="chip" data-f="boy" type="button">Boys</button>
-      <button class="chip" data-f="girl" type="button">Girls</button>
       <button class="chip" data-f="shortlist" type="button">On our sheet</button>
       <button class="chip" data-f="blend" type="button">Family blends</button>
       <button class="chip" data-f="world" type="button">World roots</button>
@@ -156,6 +154,9 @@
       <button class="chip" data-f="middle" type="button">Middle ground</button>
       <button class="chip" data-f="sinhala" type="button">Sinhala</button>
       <button class="chip" data-f="modern" type="button">Modern Indian</button>
+      <button class="chip" data-f="drav-trad" type="button">Traditional Dravidian</button>
+      <button class="chip" data-f="drav-modern" type="button">Modern Dravidian</button>
+      <button class="chip" data-f="drav-intl" type="button">International Dravidian</button>
       <button class="chip" data-f="custom" type="button">Added by us</button>
     </div>
     <div id="fullList" class="rows"></div>
@@ -183,6 +184,20 @@
     <button class="btn" type="submit">Post</button>
   </form>
 </section>
+
+<div class="sheet" id="roleSheet" hidden>
+  <div class="sheet-inner">
+    <h3 id="roleTitle">Add to finalists</h3>
+    <p class="sub" id="roleSub">Which part of the full name is this?</p>
+    <div class="role-pick">
+      <button class="vote-btn" data-role="first" type="button"><b>First</b>First name</button>
+      <button class="vote-btn" data-role="last" type="button"><b>Last</b>Last name</button>
+    </div>
+    <div class="sheet-actions">
+      <button class="btn ghost" id="roleCancel" type="button">Cancel</button>
+    </div>
+  </div>
+</div>
 
 <div class="sheet" id="addSheet" hidden>
   <div class="sheet-inner">

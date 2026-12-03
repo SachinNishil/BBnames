@@ -108,7 +108,8 @@
       list: $('#listPanel').hidden === false,
       detail: $('#detailPanel').hidden === false ? detailId : null,
       history: $('#historyPanel').hidden === false,
-      add: $('#addSheet').hidden === false
+      add: $('#addSheet').hidden === false,
+      role: $('#roleSheet').hidden === false
     };
   }
   function pushNav() {
@@ -119,6 +120,7 @@
     $('#historyPanel').hidden = !s.history;
     if (s.history) renderHistory();
     $('#addSheet').hidden = !s.add;
+    $('#roleSheet').hidden = !s.role;
     $('#listPanel').hidden = !s.list;
     if (s.detail) { detailId = s.detail; renderDetail(); $('#detailPanel').hidden = false; }
     else $('#detailPanel').hidden = true;
@@ -193,6 +195,9 @@
     if (n.tag === 'middle') return 'Middle ground';
     if (n.tag === 'sinhala') return 'Sinhala';
     if (n.tag === 'modern') return 'Modern Indian';
+    if (n.tag === 'drav-trad') return 'Traditional Dravidian';
+    if (n.tag === 'drav-modern') return 'Modern Dravidian';
+    if (n.tag === 'drav-intl') return 'International Dravidian';
     if (n.tag === 'custom') return 'Added by us';
     return '';
   }
@@ -542,8 +547,8 @@
   function renderList() {
     var q = ($('#search').value || '').trim().toLowerCase();
     var rows = orderedNames().filter(function (n) {
-      if (listFilter === 'boy' || listFilter === 'girl') { if (n.gender !== listFilter) return false; }
-      else if (listFilter !== 'all') { if (n.tag !== listFilter) return false; }
+      if (state.gender !== 'all' && n.gender !== state.gender) return false;
+      if (listFilter !== 'all' && n.tag !== listFilter) return false;
       if (!q) return true;
       return (n.name + ' ' + (n.origin || '') + ' ' + (n.meaning || '')).toLowerCase().indexOf(q) > -1;
     });
@@ -587,17 +592,21 @@
       '<div class="d-label">Finalists</div>' +
       (function () {
         var f = finalistFor(n.id);
-        if (f) return '<button class="btn ghost fin-btn" id="finToggle" data-slot="' + f.slot +
-          '" type="button">Remove from finalists (slot ' + f.slot + ')</button>';
-        if (!freeSlot()) return '<p class="hint">All ten slots are taken. Free one up first.</p>';
+        if (f) return '<button class="btn ghost fin-btn" id="finToggle" data-key="' + finKey(f) +
+          '" type="button">Remove from finalists (' + (f.role === 'last' ? 'last' : 'first') +
+          ' name, slot ' + f.slot + ')</button>';
+        if (!freeSlot(n.gender)) return '<p class="hint">All ten ' +
+          (n.gender === 'boy' ? 'boy' : 'girl') + ' slots are taken. Free one up first.</p>';
         return '<button class="btn fin-btn" id="finToggle" type="button">Add to finalists</button>';
       })() +
       '<div class="d-label">Comments</div>' + cmts;
 
     var ft = $('#finToggle');
     if (ft) ft.addEventListener('click', function () {
-      if (ft.dataset.slot) removeFinalist(parseInt(ft.dataset.slot, 10));
-      else addFinalist(n.id);
+      if (ft.dataset.key) {
+        var parts = ft.dataset.key.split(':');
+        removeFinalist(parts[0], parseInt(parts[1], 10));
+      } else askRole(n.id);
     });
 
     $$('#detailBody .vote-btn').forEach(function (b) {
@@ -648,70 +657,107 @@
 
   /* ---------- finalists ---------- */
   var MAX_FINALISTS = 10;
+  var pendingPick = null;                 // name waiting on a first/last answer
+
   function finalists() { return state.finalists || (state.finalists = []); }
+  function finKey(f) { return f.gender + ':' + f.slot; }
   function finalistFor(nameId) {
     return finalists().filter(function (f) { return f.name_id === nameId; })[0];
   }
-  function freeSlot() {
+  function freeSlot(gender) {
     var taken = {};
-    finalists().forEach(function (f) { taken[f.slot] = true; });
+    finalists().forEach(function (f) { if (f.gender === gender) taken[f.slot] = true; });
     for (var i = 1; i <= MAX_FINALISTS; i++) if (!taken[i]) return i;
     return 0;
   }
-  function addFinalist(nameId) {
-    if (finalistFor(nameId)) { toast('Already a finalist'); return; }
-    var slot = freeSlot();
-    if (!slot) { toast('All ten slots are taken'); return; }
+  function visibleGenders() {
+    return state.gender === 'all' ? ['boy', 'girl'] : [state.gender];
+  }
+
+  function askRole(nameId) {
     var n = byId(nameId);
-    var row = { slot: slot, name_id: nameId, first: n ? n.name : '', last: '' };
+    if (!n) return;
+    if (!freeSlot(n.gender)) {
+      toast('All ten ' + (n.gender === 'boy' ? 'boy' : 'girl') + ' slots are taken');
+      return;
+    }
+    pendingPick = nameId;
+    $('#roleTitle').textContent = 'Add ' + n.name;
+    $('#roleSub').textContent = 'Is this the first name or the last name?';
+    openOverlay(function () { $('#roleSheet').hidden = false; });
+  }
+
+  function addFinalist(nameId, role) {
+    var n = byId(nameId);
+    if (!n) return;
+    if (finalistFor(nameId)) { toast('Already a finalist'); return; }
+    var slot = freeSlot(n.gender);
+    if (!slot) { toast('All ten slots are taken'); return; }
+    var row = {
+      gender: n.gender, slot: slot, name_id: nameId, role: role,
+      first: role === 'first' ? n.name : '',
+      last: role === 'last' ? n.name : ''
+    };
     finalists().push(row);
     save();
     if (window.Sync) Sync.pushFinalist(row);
     renderFinalists(); renderDetail();
-    toast((n ? n.name : 'Added') + ' is finalist ' + slot);
+    toast(n.name + ' added as ' + (role === 'first' ? 'a first name' : 'a last name'));
   }
-  function removeFinalist(slot) {
-    state.finalists = finalists().filter(function (f) { return f.slot !== slot; });
+
+  function removeFinalist(gender, slot) {
+    state.finalists = finalists().filter(function (f) {
+      return !(f.gender === gender && f.slot === slot);
+    });
     save();
-    if (window.Sync) Sync.clearFinalist(slot);
+    if (window.Sync) Sync.clearFinalist(gender, slot);
     renderFinalists(); renderDetail();
   }
+
   function finalistFullName(f) {
     return [(f.first || '').trim(), (f.last || '').trim()].filter(Boolean).join(' ');
   }
 
-  function renderFinalists() {
-    var list = finalists().slice().sort(function (a, b) { return a.slot - b.slot; });
-    var bySlot = {};
-    list.forEach(function (f) { bySlot[f.slot] = f; });
-    var html = '';
-    for (var i = 1; i <= MAX_FINALISTS; i++) {
-      var f = bySlot[i];
-      if (!f) {
-        html += '<div class="slotcard slot-empty"><span class="slot-no">' + i + '</span>' +
-          '<span>Empty. Open a name from Matches and add it here.</span></div>';
-        continue;
-      }
-      var n = byId(f.name_id);
-      var full = finalistFullName(f);
-      html += '<div class="slotcard ' + (n ? n.gender : '') + '">' +
-        '<div class="top"><span class="slot-no">' + i + '</span>' +
-        '<span class="slot-pick"><b>' + esc(n ? n.name : f.first || 'Name') + '</b>' +
-        '<span>' + esc(n ? (n.origin || '') : '') + '</span></span>' +
-        '<button class="slot-rm" data-rmfin="' + i + '" type="button" aria-label="Remove">\u2715</button></div>' +
-        '<div class="slot-fields">' +
-        '<label>First name<input type="text" data-fin="' + i + '" data-part="first" value="' + esc(f.first || '') + '" /></label>' +
-        '<label>Last name<input type="text" data-fin="' + i + '" data-part="last" value="' + esc(f.last || '') + '" /></label>' +
-        '</div>' +
-        (full ? '<div class="slot-full">Reads as <b>' + esc(full) + '</b></div>' : '') +
-        '</div>';
+  function slotHtmlFor(gender, slot, f) {
+    if (!f) {
+      return '<div class="slotcard slot-empty"><span class="slot-no">' + slot + '</span>' +
+        '<span>Empty. Open a name from Matches and add it here.</span></div>';
     }
+    var n = byId(f.name_id);
+    var full = finalistFullName(f);
+    var key = gender + ':' + slot;
+    return '<div class="slotcard ' + gender + '">' +
+      '<div class="top"><span class="slot-no">' + slot + '</span>' +
+      '<span class="slot-pick"><b>' + esc(n ? n.name : (f.first || f.last || 'Name')) + '</b>' +
+      '<span>' + esc(n ? (n.origin || '') : '') + '</span></span>' +
+      '<span class="slot-role">' + (f.role === 'last' ? 'Last' : 'First') + '</span>' +
+      '<button class="slot-rm" data-rmfin="' + key + '" type="button" aria-label="Remove">\u2715</button></div>' +
+      '<div class="slot-fields">' +
+      '<label>First name<input type="text" data-fin="' + key + '" data-part="first" value="' + esc(f.first || '') + '" /></label>' +
+      '<label>Last name<input type="text" data-fin="' + key + '" data-part="last" value="' + esc(f.last || '') + '" /></label>' +
+      '</div>' +
+      (full ? '<div class="slot-full">Reads as <b>' + esc(full) + '</b></div>' : '') +
+      '</div>';
+  }
+
+  function renderFinalists() {
+    var bySlot = {};
+    finalists().forEach(function (f) { bySlot[finKey(f)] = f; });
+    var show = visibleGenders();
+    var html = '';
+    show.forEach(function (g) {
+      if (show.length > 1) {
+        html += '<div class="fin-group ' + g + '"><span class="pip"></span>' +
+          (g === 'boy' ? 'Boys' : 'Girls') + '</div>';
+      }
+      for (var i = 1; i <= MAX_FINALISTS; i++) html += slotHtmlFor(g, i, bySlot[g + ':' + i]);
+    });
     $('#finList').innerHTML = html;
 
     $$('#finList input[data-fin]').forEach(function (inp) {
       inp.addEventListener('input', function () {
-        var slot = parseInt(inp.dataset.fin, 10);
-        var f = finalists().filter(function (x) { return x.slot === slot; })[0];
+        var parts = inp.dataset.fin.split(':');
+        var f = bySlot[inp.dataset.fin];
         if (!f) return;
         f[inp.dataset.part] = inp.value;
         save();
@@ -722,22 +768,29 @@
           var line = card && card.querySelector('.slot-full');
           var full = finalistFullName(f);
           if (line) line.innerHTML = full ? 'Reads as <b>' + esc(full) + '</b>' : '';
-          else if (full) card.insertAdjacentHTML('beforeend', '<div class="slot-full">Reads as <b>' + esc(full) + '</b></div>');
+          else if (full && card) card.insertAdjacentHTML('beforeend',
+            '<div class="slot-full">Reads as <b>' + esc(full) + '</b></div>');
         }, 500);
       });
     });
     $$('#finList [data-rmfin]').forEach(function (b) {
-      b.addEventListener('click', function () { removeFinalist(parseInt(b.dataset.rmfin, 10)); });
+      b.addEventListener('click', function () {
+        var parts = b.dataset.rmfin.split(':');
+        removeFinalist(parts[0], parseInt(parts[1], 10));
+      });
     });
 
-    var used = finalists().length;
-    $('#finHead').textContent = used ? used + ' of ' + MAX_FINALISTS + ' chosen' : 'Finalists';
-    $('#finSub').textContent = used
+    var inView = finalists().filter(function (f) { return show.indexOf(f.gender) > -1; }).length;
+    var cap = show.length * MAX_FINALISTS;
+    $('#finHead').textContent = inView ? inView + ' of ' + cap + ' chosen' : 'Finalists';
+    $('#finSub').textContent = inView
       ? 'Write each one out in full to hear how it sits.'
-      : 'Ten slots. Open a name from Matches and add it here.';
+      : (show.length > 1 ? 'Ten slots each. Open a name from Matches and add it here.'
+         : 'Ten slots. Open a name from Matches and add it here.');
+    var total = finalists().length;
     var bd = $('#finBadge');
-    bd.hidden = used === 0;
-    bd.textContent = used;
+    bd.hidden = total === 0;
+    bd.textContent = total;
   }
 
   /* ---------- version history ---------- */
@@ -817,11 +870,13 @@
     }).join('\n');
   }
   function finalistsCsv() {
-    var rows = [['Slot', 'Name', 'First name', 'Last name', 'Full name', 'Origin', 'Meaning']];
-    finalists().slice().sort(function (a, b) { return a.slot - b.slot; }).forEach(function (f) {
+    var rows = [['Gender', 'Slot', 'Name', 'Used as', 'First name', 'Last name', 'Full name', 'Origin', 'Meaning']];
+    finalists().slice().sort(function (a, b) {
+      return a.gender < b.gender ? -1 : a.gender > b.gender ? 1 : a.slot - b.slot;
+    }).forEach(function (f) {
       var n = byId(f.name_id) || {};
-      rows.push([f.slot, n.name || '', f.first || '', f.last || '', finalistFullName(f),
-        n.origin || '', n.meaning || '']);
+      rows.push([f.gender, f.slot, n.name || '', f.role || 'first', f.first || '', f.last || '',
+        finalistFullName(f), n.origin || '', n.meaning || '']);
     });
     return rows;
   }
@@ -860,6 +915,8 @@
       $$('#genderSeg .seg-btn').forEach(function (x) { x.classList.toggle('is-active', x === b); });
       buildPool(); renderDeck();
       if (currentView === 'matches') renderMatches(); else matchesDirty = true;
+      renderFinalists();
+      if ($('#listPanel').hidden === false) renderList();
     });
   });
 
@@ -870,7 +927,8 @@
   document.addEventListener('keydown', function (e) {
     if (currentView !== 'swipe') return;
     if ($('#listPanel').hidden === false || $('#addSheet').hidden === false ||
-        $('#detailPanel').hidden === false || $('#historyPanel').hidden === false) return;
+        $('#detailPanel').hidden === false || $('#historyPanel').hidden === false ||
+        $('#roleSheet').hidden === false) return;
     if (/input|textarea/i.test(e.target.tagName || '')) return;
     if (e.key === 'ArrowRight') swipeTop('like');
     if (e.key === 'ArrowLeft') swipeTop('pass');
@@ -944,6 +1002,19 @@
       $$('#chips .chip').forEach(function (x) { x.classList.toggle('is-active', x === c); });
       renderList();
     });
+  });
+
+  $$('#roleSheet [data-role]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = pendingPick;
+      pendingPick = null;
+      closeTop();
+      if (id) addFinalist(id, b.dataset.role);
+    });
+  });
+  $('#roleCancel').addEventListener('click', function () { pendingPick = null; closeTop(); });
+  $('#roleSheet').addEventListener('click', function (e) {
+    if (e.target.id === 'roleSheet') { pendingPick = null; closeTop(); }
   });
 
   var addGender = 'boy';

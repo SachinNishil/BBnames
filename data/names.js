@@ -8839,5 +8839,2405 @@ window.NAMES = [
 "origin": "Modern Indian",
 "meaning": "A modern coinage",
 "tag": "modern"
+},
+{
+"id": "dhakshan-boy",
+"name": "Dhakshan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Capable, skilled; from Daksha",
+"tag": "drav-trad"
+},
+{
+"id": "dharman-boy",
+"name": "Dharman",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "One who upholds what is right",
+"tag": "drav-trad"
+},
+{
+"id": "dhivakaran-boy",
+"name": "Dhivakaran",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The maker of the day; the sun",
+"tag": "drav-trad"
+},
+{
+"id": "dayalan-boy",
+"name": "Dayalan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Full of compassion",
+"tag": "drav-trad"
+},
+{
+"id": "dhandapani-boy",
+"name": "Dhandapani",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "He who holds the staff; Murugan",
+"tag": "drav-trad"
+},
+{
+"id": "dhanapalan-boy",
+"name": "Dhanapalan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Guardian of wealth",
+"tag": "drav-trad"
+},
+{
+"id": "devaraj-boy",
+"name": "Devaraj",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "King among the gods",
+"tag": "drav-trad"
+},
+{
+"id": "dhanraj-boy",
+"name": "Dhanraj",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord of riches",
+"tag": "drav-trad"
+},
+{
+"id": "durai-boy",
+"name": "Durai",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "Lord, chieftain; a title of respect",
+"tag": "drav-trad"
+},
+{
+"id": "deepan-boy",
+"name": "Deepan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "One who kindles the lamp",
+"tag": "drav-trad"
+},
+{
+"id": "dhruvan-boy",
+"name": "Dhruvan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The steadfast one; the Pole Star",
+"tag": "drav-trad"
+},
+{
+"id": "kandan-boy",
+"name": "Kandan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "An old Tamil name for Murugan",
+"tag": "drav-trad"
+},
+{
+"id": "kathiresan-boy",
+"name": "Kathiresan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "Lord of the rays; Murugan of Thiruchendur",
+"tag": "drav-trad"
+},
+{
+"id": "kannappan-boy",
+"name": "Kannappan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The devoted hunter who gave his eyes",
+"tag": "drav-trad"
+},
+{
+"id": "karikalan-boy",
+"name": "Karikalan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The great Chola of the Kaveri delta",
+"tag": "drav-trad"
+},
+{
+"id": "kaviyarasan-boy",
+"name": "Kaviyarasan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "King among poets",
+"tag": "drav-trad"
+},
+{
+"id": "kalaimani-boy",
+"name": "Kalaimani",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "A jewel of the arts",
+"tag": "drav-trad"
+},
+{
+"id": "kumaresan-boy",
+"name": "Kumaresan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The youthful lord; Murugan",
+"tag": "drav-trad"
+},
+{
+"id": "kumaran-boy",
+"name": "Kumaran",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The young one; Murugan",
+"tag": "drav-trad"
+},
+{
+"id": "kesavan-boy",
+"name": "Kesavan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The long haired one",
+"tag": "drav-trad"
+},
+{
+"id": "kathirvel-boy",
+"name": "Kathirvel",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The shining spear of Murugan",
+"tag": "drav-trad"
+},
+{
+"id": "kanagaraj-boy",
+"name": "Kanagaraj",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "King of gold",
+"tag": "drav-trad"
+},
+{
+"id": "karunakaran-boy",
+"name": "Karunakaran",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "A wellspring of mercy",
+"tag": "drav-trad"
+},
+{
+"id": "kovalan-boy",
+"name": "Kovalan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The merchant hero of the Silappatikaram",
+"tag": "drav-trad"
+},
+{
+"id": "kannadasan-boy",
+"name": "Kannadasan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "Servant of Kannan; the poet of Tamil song",
+"tag": "drav-trad"
+},
+{
+"id": "kulasekaran-boy",
+"name": "Kulasekaran",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Crown of the lineage",
+"tag": "drav-trad"
+},
+{
+"id": "kalidasan-boy",
+"name": "Kalidasan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Servant of Kali; the classical poet",
+"tag": "drav-trad"
+},
+{
+"id": "kirubakaran-boy",
+"name": "Kirubakaran",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "One who shows grace",
+"tag": "drav-trad"
+},
+{
+"id": "haridas-boy",
+"name": "Haridas",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Servant of Hari",
+"tag": "drav-trad"
+},
+{
+"id": "hemanathan-boy",
+"name": "Hemanathan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord of gold",
+"tag": "drav-trad"
+},
+{
+"id": "hariharan-boy",
+"name": "Hariharan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Vishnu and Shiva as one",
+"tag": "drav-trad"
+},
+{
+"id": "hemachandran-boy",
+"name": "Hemachandran",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The golden moon",
+"tag": "drav-trad"
+},
+{
+"id": "harishankar-boy",
+"name": "Harishankar",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Vishnu and Shiva together",
+"tag": "drav-trad"
+},
+{
+"id": "nagarajan-boy",
+"name": "Nagarajan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "King of serpents",
+"tag": "drav-trad"
+},
+{
+"id": "nambirajan-boy",
+"name": "Nambirajan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "King of those who believe",
+"tag": "drav-trad"
+},
+{
+"id": "narasimhan-boy",
+"name": "Narasimhan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The man lion",
+"tag": "drav-trad"
+},
+{
+"id": "nataraj-boy",
+"name": "Nataraj",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord of the dance",
+"tag": "drav-trad"
+},
+{
+"id": "navaneethan-boy",
+"name": "Navaneethan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Fresh butter; the sweetness of Krishna",
+"tag": "drav-trad"
+},
+{
+"id": "neduncheliyan-boy",
+"name": "Neduncheliyan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The tall and prosperous Pandya king",
+"tag": "drav-trad"
+},
+{
+"id": "nilakantan-boy",
+"name": "Nilakantan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The blue throated one",
+"tag": "drav-trad"
+},
+{
+"id": "nirmalan-boy",
+"name": "Nirmalan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Without a stain",
+"tag": "drav-trad"
+},
+{
+"id": "nithyanandan-boy",
+"name": "Nithyanandan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Of unending joy",
+"tag": "drav-trad"
+},
+{
+"id": "nagendran-boy",
+"name": "Nagendran",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord of serpents",
+"tag": "drav-trad"
+},
+{
+"id": "nandakumar-boy",
+"name": "Nandakumar",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The son of Nanda",
+"tag": "drav-trad"
+},
+{
+"id": "natesan-boy",
+"name": "Natesan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord of the dance",
+"tag": "drav-trad"
+},
+{
+"id": "nedumaran-boy",
+"name": "Nedumaran",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The tall and valiant Pandya",
+"tag": "drav-trad"
+},
+{
+"id": "nellaiappan-boy",
+"name": "Nellaiappan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The lord of Nellai, Tirunelveli",
+"tag": "drav-trad"
+},
+{
+"id": "sambandhan-boy",
+"name": "Sambandhan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The bond; the child saint of Sirkazhi",
+"tag": "drav-trad"
+},
+{
+"id": "sankaran-boy",
+"name": "Sankaran",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "One who brings about good",
+"tag": "drav-trad"
+},
+{
+"id": "saravanan-boy",
+"name": "Saravanan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "Of the reed pond where Murugan was born",
+"tag": "drav-trad"
+},
+{
+"id": "selvarajan-boy",
+"name": "Selvarajan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "King of prosperity",
+"tag": "drav-trad"
+},
+{
+"id": "senguttuvan-boy",
+"name": "Senguttuvan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The upright ruler; the great Chera king",
+"tag": "drav-trad"
+},
+{
+"id": "shanmugam-boy",
+"name": "Shanmugam",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The six faced one; Murugan",
+"tag": "drav-trad"
+},
+{
+"id": "sivaprakasam-boy",
+"name": "Sivaprakasam",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The light of Shiva",
+"tag": "drav-trad"
+},
+{
+"id": "somasundaram-boy",
+"name": "Somasundaram",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Beautiful as the moon",
+"tag": "drav-trad"
+},
+{
+"id": "sundaram-boy",
+"name": "Sundaram",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Beauty itself",
+"tag": "drav-trad"
+},
+{
+"id": "swaminathan-boy",
+"name": "Swaminathan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord of lords",
+"tag": "drav-trad"
+},
+{
+"id": "sivanandan-boy",
+"name": "Sivanandan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The bliss of Shiva",
+"tag": "drav-trad"
+},
+{
+"id": "sudalaimuthu-boy",
+"name": "Sudalaimuthu",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "An old southern village name; the pearl of the guardian",
+"tag": "drav-trad"
+},
+{
+"id": "soorya-boy",
+"name": "Soorya",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The sun",
+"tag": "drav-trad"
+},
+{
+"id": "thirumalai-boy",
+"name": "Thirumalai",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The sacred hill",
+"tag": "drav-trad"
+},
+{
+"id": "thiruvengadam-boy",
+"name": "Thiruvengadam",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The sacred hill of Vengadam, Tirupati",
+"tag": "drav-trad"
+},
+{
+"id": "thangavel-boy",
+"name": "Thangavel",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The golden spear of Murugan",
+"tag": "drav-trad"
+},
+{
+"id": "thandavan-boy",
+"name": "Thandavan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The one who dances the thandavam",
+"tag": "drav-trad"
+},
+{
+"id": "thirupathi-boy",
+"name": "Thirupathi",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The sacred lord; the hill town",
+"tag": "drav-trad"
+},
+{
+"id": "thiyagarajan-boy",
+"name": "Thiyagarajan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "King of renunciation",
+"tag": "drav-trad"
+},
+{
+"id": "thondaiman-boy",
+"name": "Thondaiman",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The chieftain of Thondai Nadu",
+"tag": "drav-trad"
+},
+{
+"id": "tholkappian-boy",
+"name": "Tholkappian",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "After Tolkappiyar, the first Tamil grammarian",
+"tag": "drav-trad"
+},
+{
+"id": "thiruvalluvan-boy",
+"name": "Thiruvalluvan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "After Valluvar, who wrote the Kural",
+"tag": "drav-trad"
+},
+{
+"id": "rajagopalan-boy",
+"name": "Rajagopalan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The royal cowherd",
+"tag": "drav-trad"
+},
+{
+"id": "ramanathan-boy",
+"name": "Ramanathan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord of Rama; the Rameswaram deity",
+"tag": "drav-trad"
+},
+{
+"id": "rangasamy-boy",
+"name": "Rangasamy",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord of the stage, of Srirangam",
+"tag": "drav-trad"
+},
+{
+"id": "ravichandran-boy",
+"name": "Ravichandran",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The sun and the moon together",
+"tag": "drav-trad"
+},
+{
+"id": "rudran-boy",
+"name": "Rudran",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The fierce one",
+"tag": "drav-trad"
+},
+{
+"id": "rajaguru-boy",
+"name": "Rajaguru",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Teacher to kings",
+"tag": "drav-trad"
+},
+{
+"id": "rajendran-boy",
+"name": "Rajendran",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord among kings; the Chola emperor",
+"tag": "drav-trad"
+},
+{
+"id": "rathinavel-boy",
+"name": "Rathinavel",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The jewelled spear",
+"tag": "drav-trad"
+},
+{
+"id": "raghunathan-boy",
+"name": "Raghunathan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord of the Raghu line",
+"tag": "drav-trad"
+},
+{
+"id": "ranganathan-boy",
+"name": "Ranganathan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The reclining lord of Srirangam",
+"tag": "drav-trad"
+},
+{
+"id": "vadivelu-boy",
+"name": "Vadivelu",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The sharp spear of Murugan",
+"tag": "drav-trad"
+},
+{
+"id": "vairamuthu-boy",
+"name": "Vairamuthu",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "A pearl of diamond",
+"tag": "drav-trad"
+},
+{
+"id": "valluvan-boy",
+"name": "Valluvan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The sage of the Thirukkural",
+"tag": "drav-trad"
+},
+{
+"id": "varadarajan-boy",
+"name": "Varadarajan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "King who grants boons",
+"tag": "drav-trad"
+},
+{
+"id": "veerappan-boy",
+"name": "Veerappan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The brave one",
+"tag": "drav-trad"
+},
+{
+"id": "velayutham-boy",
+"name": "Velayutham",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The spear as a weapon; Murugan's vel",
+"tag": "drav-trad"
+},
+{
+"id": "venkatesan-boy",
+"name": "Venkatesan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord of the Venkata hill",
+"tag": "drav-trad"
+},
+{
+"id": "viswanathan-boy",
+"name": "Viswanathan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Lord of the universe",
+"tag": "drav-trad"
+},
+{
+"id": "velmurugan-boy",
+"name": "Velmurugan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "Murugan of the spear",
+"tag": "drav-trad"
+},
+{
+"id": "vinayagam-boy",
+"name": "Vinayagam",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The remover of obstacles",
+"tag": "drav-trad"
+},
+{
+"id": "vallabhan-boy",
+"name": "Vallabhan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The beloved one",
+"tag": "drav-trad"
+},
+{
+"id": "sendhan-boy",
+"name": "Sendhan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The red one; a name of Murugan",
+"tag": "drav-trad"
+},
+{
+"id": "theerthan-boy",
+"name": "Theerthan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Of the sacred waters",
+"tag": "drav-trad"
+},
+{
+"id": "narayanan-boy",
+"name": "Narayanan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "One who rests on the waters",
+"tag": "drav-trad"
+},
+{
+"id": "subramanian-boy",
+"name": "Subramanian",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Dear to the learned; Murugan",
+"tag": "drav-trad"
+},
+{
+"id": "harikrishnan-boy",
+"name": "Harikrishnan",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "Hari and Krishna as one",
+"tag": "drav-trad"
+},
+{
+"id": "dharmadurai-boy",
+"name": "Dharmadurai",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "Lord of righteousness",
+"tag": "drav-trad"
+},
+{
+"id": "kathavarayan-boy",
+"name": "Kathavarayan",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The guardian at the gate",
+"tag": "drav-trad"
+},
+{
+"id": "thirunavukkarasu-boy",
+"name": "Thirunavukkarasu",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "King of the tongue; the saint Appar",
+"tag": "drav-trad"
+},
+{
+"id": "sathyamurthy-boy",
+"name": "Sathyamurthy",
+"gender": "boy",
+"origin": "Tamil / Sanskrit",
+"meaning": "The embodiment of truth",
+"tag": "drav-trad"
+},
+{
+"id": "nallathambi-boy",
+"name": "Nallathambi",
+"gender": "boy",
+"origin": "Tamil",
+"meaning": "The good younger brother",
+"tag": "drav-trad"
+},
+{
+"id": "dhanvin-boy",
+"name": "Dhanvin",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "An archer; one who aims well",
+"tag": "drav-modern"
+},
+{
+"id": "dhiyan-boy",
+"name": "Dhiyan",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Of deep attention",
+"tag": "drav-modern"
+},
+{
+"id": "daksith-boy",
+"name": "Daksith",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Skilled, able",
+"tag": "drav-modern"
+},
+{
+"id": "dharun-boy",
+"name": "Dharun",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "One who bears and sustains",
+"tag": "drav-modern"
+},
+{
+"id": "dheeran-boy",
+"name": "Dheeran",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "The brave one",
+"tag": "drav-modern"
+},
+{
+"id": "dhilip-boy",
+"name": "Dhilip",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Protector of the land",
+"tag": "drav-modern"
+},
+{
+"id": "dhinesh-boy",
+"name": "Dhinesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord of the day",
+"tag": "drav-modern"
+},
+{
+"id": "dhanvik-boy",
+"name": "Dhanvik",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage; of the bow",
+"tag": "drav-modern"
+},
+{
+"id": "darshil-boy",
+"name": "Darshil",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "One who sees clearly",
+"tag": "drav-modern"
+},
+{
+"id": "dhyanesh-boy",
+"name": "Dhyanesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord of meditation",
+"tag": "drav-modern"
+},
+{
+"id": "dhrithik-boy",
+"name": "Dhrithik",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "One who holds steady",
+"tag": "drav-modern"
+},
+{
+"id": "deshan-boy",
+"name": "Deshan",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "Of the land",
+"tag": "drav-modern"
+},
+{
+"id": "dharsan-boy",
+"name": "Dharsan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "A sight, a beholding",
+"tag": "drav-modern"
+},
+{
+"id": "dheeshan-boy",
+"name": "Dheeshan",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern southern coinage",
+"tag": "drav-modern"
+},
+{
+"id": "darun-boy",
+"name": "Darun",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Firm, resolute",
+"tag": "drav-modern"
+},
+{
+"id": "dhanvanth-boy",
+"name": "Dhanvanth",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Prosperous, well endowed",
+"tag": "drav-modern"
+},
+{
+"id": "deevith-boy",
+"name": "Deevith",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage; of light",
+"tag": "drav-modern"
+},
+{
+"id": "kiyansh-boy",
+"name": "Kiyansh",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage; a part of grace",
+"tag": "drav-modern"
+},
+{
+"id": "karthik-boy",
+"name": "Karthik",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Of the month of Kartikai; Murugan",
+"tag": "drav-modern"
+},
+{
+"id": "kaarthi-boy",
+"name": "Kaarthi",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Radiance, brilliance",
+"tag": "drav-modern"
+},
+{
+"id": "kavish-boy",
+"name": "Kavish",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord of poets",
+"tag": "drav-modern"
+},
+{
+"id": "kishan-boy",
+"name": "Kishan",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "The dark one; Krishna",
+"tag": "drav-modern"
+},
+{
+"id": "krithik-boy",
+"name": "Krithik",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "One who does, one who makes",
+"tag": "drav-modern"
+},
+{
+"id": "kanish-boy",
+"name": "Kanish",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage",
+"tag": "drav-modern"
+},
+{
+"id": "kaviyan-boy",
+"name": "Kaviyan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "A poet",
+"tag": "drav-modern"
+},
+{
+"id": "kirthan-boy",
+"name": "Kirthan",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "A song of praise",
+"tag": "drav-modern"
+},
+{
+"id": "kritesh-boy",
+"name": "Kritesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord of action",
+"tag": "drav-modern"
+},
+{
+"id": "kowshik-boy",
+"name": "Kowshik",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Of the sage Kaushika",
+"tag": "drav-modern"
+},
+{
+"id": "kiruthik-boy",
+"name": "Kiruthik",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Tamil form of Karthik",
+"tag": "drav-modern"
+},
+{
+"id": "hemanth-boy",
+"name": "Hemanth",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "The early winter season",
+"tag": "drav-modern"
+},
+{
+"id": "haresh-boy",
+"name": "Haresh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord Hari",
+"tag": "drav-modern"
+},
+{
+"id": "hithesh-boy",
+"name": "Hithesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "One who wishes others well",
+"tag": "drav-modern"
+},
+{
+"id": "harshith-boy",
+"name": "Harshith",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Full of gladness",
+"tag": "drav-modern"
+},
+{
+"id": "hrithik-boy",
+"name": "Hrithik",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Of the heart; truthful",
+"tag": "drav-modern"
+},
+{
+"id": "harivarshan-boy",
+"name": "Harivarshan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "The rain of Hari",
+"tag": "drav-modern"
+},
+{
+"id": "hasvanth-boy",
+"name": "Hasvanth",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage; cheerful",
+"tag": "drav-modern"
+},
+{
+"id": "nithish-boy",
+"name": "Nithish",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord of what is right",
+"tag": "drav-modern"
+},
+{
+"id": "nikilan-boy",
+"name": "Nikilan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "The whole, the complete",
+"tag": "drav-modern"
+},
+{
+"id": "naveen-boy",
+"name": "Naveen",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "New",
+"tag": "drav-modern"
+},
+{
+"id": "nitharsan-boy",
+"name": "Nitharsan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Clear proof; evidence",
+"tag": "drav-modern"
+},
+{
+"id": "nandhan-boy",
+"name": "Nandhan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "One who gives joy",
+"tag": "drav-modern"
+},
+{
+"id": "naren-boy",
+"name": "Naren",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Of men; a leader",
+"tag": "drav-modern"
+},
+{
+"id": "nishanth-boy",
+"name": "Nishanth",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "The end of night, daybreak",
+"tag": "drav-modern"
+},
+{
+"id": "nithilan-boy",
+"name": "Nithilan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "A pearl",
+"tag": "drav-modern"
+},
+{
+"id": "navein-boy",
+"name": "Navein",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Tamil form of Naveen; new",
+"tag": "drav-modern"
+},
+{
+"id": "nethran-boy",
+"name": "Nethran",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "The eye; one who leads",
+"tag": "drav-modern"
+},
+{
+"id": "sakthi-boy",
+"name": "Sakthi",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Strength, the living force",
+"tag": "drav-modern"
+},
+{
+"id": "sathvik-boy",
+"name": "Sathvik",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Of a calm and pure nature",
+"tag": "drav-modern"
+},
+{
+"id": "sharvesh-boy",
+"name": "Sharvesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord of all",
+"tag": "drav-modern"
+},
+{
+"id": "shivanesh-boy",
+"name": "Shivanesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Lord Shiva",
+"tag": "drav-modern"
+},
+{
+"id": "sudharsan-boy",
+"name": "Sudharsan",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Good to look upon",
+"tag": "drav-modern"
+},
+{
+"id": "surya-boy",
+"name": "Surya",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "The sun",
+"tag": "drav-modern"
+},
+{
+"id": "swaroop-boy",
+"name": "Swaroop",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "One's own true form",
+"tag": "drav-modern"
+},
+{
+"id": "sibi-boy",
+"name": "Sibi",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "The king who gave his own flesh",
+"tag": "drav-modern"
+},
+{
+"id": "srinesh-boy",
+"name": "Srinesh",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage; lord of fortune",
+"tag": "drav-modern"
+},
+{
+"id": "sarvesh-boy",
+"name": "Sarvesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord of everything",
+"tag": "drav-modern"
+},
+{
+"id": "sreehan-boy",
+"name": "Sreehan",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage; auspicious",
+"tag": "drav-modern"
+},
+{
+"id": "tharun-boy",
+"name": "Tharun",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Young",
+"tag": "drav-modern"
+},
+{
+"id": "thanish-boy",
+"name": "Thanish",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage; ambitious",
+"tag": "drav-modern"
+},
+{
+"id": "tharanesh-boy",
+"name": "Tharanesh",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "Lord of the earth",
+"tag": "drav-modern"
+},
+{
+"id": "tanvish-boy",
+"name": "Tanvish",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage",
+"tag": "drav-modern"
+},
+{
+"id": "tharshan-boy",
+"name": "Tharshan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "A sight, a vision",
+"tag": "drav-modern"
+},
+{
+"id": "thanvik-boy",
+"name": "Thanvik",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage",
+"tag": "drav-modern"
+},
+{
+"id": "tharunesh-boy",
+"name": "Tharunesh",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "Lord of the young",
+"tag": "drav-modern"
+},
+{
+"id": "theeran-boy",
+"name": "Theeran",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Courage itself",
+"tag": "drav-modern"
+},
+{
+"id": "rohith-boy",
+"name": "Rohith",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Red; the first light",
+"tag": "drav-modern"
+},
+{
+"id": "rakshan-boy",
+"name": "Rakshan",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "One who protects",
+"tag": "drav-modern"
+},
+{
+"id": "ranvith-boy",
+"name": "Ranvith",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage; brave",
+"tag": "drav-modern"
+},
+{
+"id": "rishith-boy",
+"name": "Rishith",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Of the sages",
+"tag": "drav-modern"
+},
+{
+"id": "ritesh-boy",
+"name": "Ritesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord of the right order",
+"tag": "drav-modern"
+},
+{
+"id": "rudhran-boy",
+"name": "Rudhran",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "The fierce one",
+"tag": "drav-modern"
+},
+{
+"id": "rakesh-boy",
+"name": "Rakesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord of the night; the moon",
+"tag": "drav-modern"
+},
+{
+"id": "rithesh-boy",
+"name": "Rithesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord of truth and order",
+"tag": "drav-modern"
+},
+{
+"id": "rudransh-boy",
+"name": "Rudransh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "A part of Rudra",
+"tag": "drav-modern"
+},
+{
+"id": "vishanth-boy",
+"name": "Vishanth",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage; calm",
+"tag": "drav-modern"
+},
+{
+"id": "vikram-boy",
+"name": "Vikram",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Valour, a stride",
+"tag": "drav-modern"
+},
+{
+"id": "vinoth-boy",
+"name": "Vinoth",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Delight, pleasure",
+"tag": "drav-modern"
+},
+{
+"id": "varshan-boy",
+"name": "Varshan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "The rains",
+"tag": "drav-modern"
+},
+{
+"id": "vishwak-boy",
+"name": "Vishwak",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Of the whole world",
+"tag": "drav-modern"
+},
+{
+"id": "vedhanth-boy",
+"name": "Vedhanth",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "The end of knowledge",
+"tag": "drav-modern"
+},
+{
+"id": "vijay-boy",
+"name": "Vijay",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Victory",
+"tag": "drav-modern"
+},
+{
+"id": "vishal-boy",
+"name": "Vishal",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Vast, broad",
+"tag": "drav-modern"
+},
+{
+"id": "visakan-boy",
+"name": "Visakan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Of the Visakam star; Murugan",
+"tag": "drav-modern"
+},
+{
+"id": "vetrivel-boy",
+"name": "Vetrivel",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "The spear of victory",
+"tag": "drav-modern"
+},
+{
+"id": "vishrut-boy",
+"name": "Vishrut",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Widely heard of, renowned",
+"tag": "drav-modern"
+},
+{
+"id": "sanjeev-boy",
+"name": "Sanjeev",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "One who gives life",
+"tag": "drav-modern"
+},
+{
+"id": "nirupam-boy",
+"name": "Nirupam",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Beyond compare",
+"tag": "drav-modern"
+},
+{
+"id": "dhanush-boy",
+"name": "Dhanush",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "A bow",
+"tag": "drav-modern"
+},
+{
+"id": "kishoth-boy",
+"name": "Kishoth",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "A modern southern coinage",
+"tag": "drav-modern"
+},
+{
+"id": "nakshath-boy",
+"name": "Nakshath",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Of the stars",
+"tag": "drav-modern"
+},
+{
+"id": "tharik-boy",
+"name": "Tharik",
+"gender": "boy",
+"origin": "Modern Dravidian",
+"meaning": "A modern coinage",
+"tag": "drav-modern"
+},
+{
+"id": "sunaad-boy",
+"name": "Sunaad",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "A pleasing sound",
+"tag": "drav-modern"
+},
+{
+"id": "hridhan-boy",
+"name": "Hridhan",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Of the heart",
+"tag": "drav-modern"
+},
+{
+"id": "ravin-boy",
+"name": "Ravin",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Of the sun",
+"tag": "drav-modern"
+},
+{
+"id": "darshik-boy",
+"name": "Darshik",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "One who perceives",
+"tag": "drav-modern"
+},
+{
+"id": "kavyesh-boy",
+"name": "Kavyesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Sanskrit",
+"meaning": "Lord of poetry",
+"tag": "drav-modern"
+},
+{
+"id": "suryan-boy",
+"name": "Suryan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "The sun",
+"tag": "drav-modern"
+},
+{
+"id": "thirumal-boy",
+"name": "Thirumal",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "The dark lord of the ancient Tamils",
+"tag": "drav-modern"
+},
+{
+"id": "nilaan-boy",
+"name": "Nilaan",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Of the moon",
+"tag": "drav-modern"
+},
+{
+"id": "dev-boy",
+"name": "Dev",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Divine; of the light",
+"tag": "drav-intl"
+},
+{
+"id": "deva-boy",
+"name": "Deva",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Of the divine",
+"tag": "drav-intl"
+},
+{
+"id": "dhan-boy",
+"name": "Dhan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Wealth",
+"tag": "drav-intl"
+},
+{
+"id": "dayan-boy",
+"name": "Dayan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "The compassionate one",
+"tag": "drav-intl"
+},
+{
+"id": "dharan-boy",
+"name": "Dharan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "One who holds the earth up",
+"tag": "drav-intl"
+},
+{
+"id": "dhira-boy",
+"name": "Dhira",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Steady, unshaken",
+"tag": "drav-intl"
+},
+{
+"id": "danav-boy",
+"name": "Danav",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Of great strength",
+"tag": "drav-intl"
+},
+{
+"id": "dinu-boy",
+"name": "Dinu",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Of the day",
+"tag": "drav-intl"
+},
+{
+"id": "kavi-boy",
+"name": "Kavi",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A poet",
+"tag": "drav-intl"
+},
+{
+"id": "kumar-boy",
+"name": "Kumar",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "The young one",
+"tag": "drav-intl"
+},
+{
+"id": "kaveen-boy",
+"name": "Kaveen",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Beauty, grace",
+"tag": "drav-intl"
+},
+{
+"id": "karun-boy",
+"name": "Karun",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Compassion",
+"tag": "drav-intl"
+},
+{
+"id": "kanan-boy",
+"name": "Kanan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "The seeing one",
+"tag": "drav-intl"
+},
+{
+"id": "keshi-boy",
+"name": "Keshi",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Long haired",
+"tag": "drav-intl"
+},
+{
+"id": "kiru-boy",
+"name": "Kiru",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Short for Kirubai; grace",
+"tag": "drav-intl"
+},
+{
+"id": "kalan-boy",
+"name": "Kalan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Of the arts",
+"tag": "drav-intl"
+},
+{
+"id": "haran-boy",
+"name": "Haran",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "One who takes sorrow away",
+"tag": "drav-intl"
+},
+{
+"id": "hemi-boy",
+"name": "Hemi",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Golden",
+"tag": "drav-intl"
+},
+{
+"id": "hiro-boy",
+"name": "Hiro",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "A diamond; from Hiranya",
+"tag": "drav-intl"
+},
+{
+"id": "hansan-boy",
+"name": "Hansan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "The swan",
+"tag": "drav-intl"
+},
+{
+"id": "nayan-boy",
+"name": "Nayan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "The eye",
+"tag": "drav-intl"
+},
+{
+"id": "nithi-boy",
+"name": "Nithi",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "What is right; also treasure",
+"tag": "drav-intl"
+},
+{
+"id": "nava-boy",
+"name": "Nava",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "New",
+"tag": "drav-intl"
+},
+{
+"id": "nithan-boy",
+"name": "Nithan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A modern short Tamil form",
+"tag": "drav-intl"
+},
+{
+"id": "niran-boy",
+"name": "Niran",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Lasting, without end",
+"tag": "drav-intl"
+},
+{
+"id": "nalan-boy",
+"name": "Nalan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "The good one; the king of the old story",
+"tag": "drav-intl"
+},
+{
+"id": "nila-boy",
+"name": "Nila",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "The moon",
+"tag": "drav-intl"
+},
+{
+"id": "nandi-boy",
+"name": "Nandi",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Joy",
+"tag": "drav-intl"
+},
+{
+"id": "navin-boy",
+"name": "Navin",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "New",
+"tag": "drav-intl"
+},
+{
+"id": "nirmal-boy",
+"name": "Nirmal",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Without a stain",
+"tag": "drav-intl"
+},
+{
+"id": "siva-boy",
+"name": "Siva",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "The auspicious one",
+"tag": "drav-intl"
+},
+{
+"id": "sunil-boy",
+"name": "Sunil",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Deep blue",
+"tag": "drav-intl"
+},
+{
+"id": "suresh-boy",
+"name": "Suresh",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Lord of the bright ones",
+"tag": "drav-intl"
+},
+{
+"id": "savan-boy",
+"name": "Savan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "The month of rain",
+"tag": "drav-intl"
+},
+{
+"id": "selva-boy",
+"name": "Selva",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Prosperity",
+"tag": "drav-intl"
+},
+{
+"id": "soman-boy",
+"name": "Soman",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Of the moon",
+"tag": "drav-intl"
+},
+{
+"id": "sundar-boy",
+"name": "Sundar",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Beautiful",
+"tag": "drav-intl"
+},
+{
+"id": "sanju-boy",
+"name": "Sanju",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A fond short form",
+"tag": "drav-intl"
+},
+{
+"id": "senan-boy",
+"name": "Senan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A commander",
+"tag": "drav-intl"
+},
+{
+"id": "tej-boy",
+"name": "Tej",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Radiance",
+"tag": "drav-intl"
+},
+{
+"id": "theva-boy",
+"name": "Theva",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Of the divine",
+"tag": "drav-intl"
+},
+{
+"id": "tilan-boy",
+"name": "Tilan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A modern short Tamil form",
+"tag": "drav-intl"
+},
+{
+"id": "tamizh-boy",
+"name": "Tamizh",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "The Tamil tongue",
+"tag": "drav-intl"
+},
+{
+"id": "tavin-boy",
+"name": "Tavin",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A modern coinage",
+"tag": "drav-intl"
+},
+{
+"id": "ravi-boy",
+"name": "Ravi",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "The sun",
+"tag": "drav-intl"
+},
+{
+"id": "ram-boy",
+"name": "Ram",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Pleasing, delightful",
+"tag": "drav-intl"
+},
+{
+"id": "rishi-boy",
+"name": "Rishi",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "A seer",
+"tag": "drav-intl"
+},
+{
+"id": "raman-boy",
+"name": "Raman",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "One who delights",
+"tag": "drav-intl"
+},
+{
+"id": "ranjan-boy",
+"name": "Ranjan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "One who pleases",
+"tag": "drav-intl"
+},
+{
+"id": "rajan-boy",
+"name": "Rajan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "A king",
+"tag": "drav-intl"
+},
+{
+"id": "rishan-boy",
+"name": "Rishan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A modern short Tamil form",
+"tag": "drav-intl"
+},
+{
+"id": "vel-boy",
+"name": "Vel",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "The spear of Murugan",
+"tag": "drav-intl"
+},
+{
+"id": "vasu-boy",
+"name": "Vasu",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Wealth; one of the bright ones",
+"tag": "drav-intl"
+},
+{
+"id": "vivek-boy",
+"name": "Vivek",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Discernment",
+"tag": "drav-intl"
+},
+{
+"id": "venu-boy",
+"name": "Venu",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "A flute",
+"tag": "drav-intl"
+},
+{
+"id": "vikas-boy",
+"name": "Vikas",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Growth, unfolding",
+"tag": "drav-intl"
+},
+{
+"id": "vasan-boy",
+"name": "Vasan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Of the spring",
+"tag": "drav-intl"
+},
+{
+"id": "vijan-boy",
+"name": "Vijan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A modern coinage",
+"tag": "drav-intl"
+},
+{
+"id": "veda-boy",
+"name": "Veda",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Knowledge",
+"tag": "drav-intl"
+},
+{
+"id": "dinesh-boy",
+"name": "Dinesh",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Lord of the day",
+"tag": "drav-intl"
+},
+{
+"id": "kailas-boy",
+"name": "Kailas",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "The silver mountain",
+"tag": "drav-intl"
+},
+{
+"id": "nikhil-boy",
+"name": "Nikhil",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Whole, entire",
+"tag": "drav-intl"
+},
+{
+"id": "sanjay-boy",
+"name": "Sanjay",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Wholly victorious",
+"tag": "drav-intl"
+},
+{
+"id": "hemal-boy",
+"name": "Hemal",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Golden",
+"tag": "drav-intl"
+},
+{
+"id": "niyan-boy",
+"name": "Niyan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A modern coinage",
+"tag": "drav-intl"
+},
+{
+"id": "shyam-boy",
+"name": "Shyam",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Dark, of the rain cloud",
+"tag": "drav-intl"
+},
+{
+"id": "suman-boy",
+"name": "Suman",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Good hearted; a flower",
+"tag": "drav-intl"
+},
+{
+"id": "sudhan-boy",
+"name": "Sudhan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "The pure one",
+"tag": "drav-intl"
+},
+{
+"id": "thaman-boy",
+"name": "Thaman",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A modern coinage",
+"tag": "drav-intl"
+},
+{
+"id": "rithu-boy",
+"name": "Rithu",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "A season",
+"tag": "drav-intl"
+},
+{
+"id": "nilesh-boy",
+"name": "Nilesh",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Lord of the blue",
+"tag": "drav-intl"
+},
+{
+"id": "sravan-boy",
+"name": "Sravan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "The monsoon month; one who listens",
+"tag": "drav-intl"
+},
+{
+"id": "vihan-boy",
+"name": "Vihan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Dawn",
+"tag": "drav-intl"
+},
+{
+"id": "vedan-boy",
+"name": "Vedan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "One who knows",
+"tag": "drav-intl"
+},
+{
+"id": "kavinesh-boy",
+"name": "Kavinesh",
+"gender": "boy",
+"origin": "Modern Dravidian / Tamil",
+"meaning": "Lord of beauty",
+"tag": "drav-modern"
+},
+{
+"id": "davin-boy",
+"name": "Davin",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A modern short Tamil form",
+"tag": "drav-intl"
+},
+{
+"id": "deval-boy",
+"name": "Deval",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Of the divine",
+"tag": "drav-intl"
+},
+{
+"id": "davith-boy",
+"name": "Davith",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A modern short Tamil form",
+"tag": "drav-intl"
+},
+{
+"id": "daran-boy",
+"name": "Daran",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "One who holds firm",
+"tag": "drav-intl"
+},
+{
+"id": "dinan-boy",
+"name": "Dinan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Of the day",
+"tag": "drav-intl"
+},
+{
+"id": "kesh-boy",
+"name": "Kesh",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Hair; from Keshava",
+"tag": "drav-intl"
+},
+{
+"id": "kunal-boy",
+"name": "Kunal",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "The lotus; a bird with golden eyes",
+"tag": "drav-intl"
+},
+{
+"id": "kalyan-boy",
+"name": "Kalyan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Wellbeing, what is good",
+"tag": "drav-intl"
+},
+{
+"id": "kamal-boy",
+"name": "Kamal",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "The lotus",
+"tag": "drav-intl"
+},
+{
+"id": "kovan-boy",
+"name": "Kovan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A king; from Ko",
+"tag": "drav-intl"
+},
+{
+"id": "hiral-boy",
+"name": "Hiral",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "A diamond",
+"tag": "drav-intl"
+},
+{
+"id": "hithan-boy",
+"name": "Hithan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "One who wishes well",
+"tag": "drav-intl"
+},
+{
+"id": "havan-boy",
+"name": "Havan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "An offering to the fire",
+"tag": "drav-intl"
+},
+{
+"id": "navan-boy",
+"name": "Navan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "The new one",
+"tag": "drav-intl"
+},
+{
+"id": "nithil-boy",
+"name": "Nithil",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A pearl",
+"tag": "drav-intl"
+},
+{
+"id": "nikesh-boy",
+"name": "Nikesh",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Lord of the whole",
+"tag": "drav-intl"
+},
+{
+"id": "niral-boy",
+"name": "Niral",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Of water; calm",
+"tag": "drav-intl"
+},
+{
+"id": "nivan-boy",
+"name": "Nivan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "A modern short Tamil form",
+"tag": "drav-intl"
+},
+{
+"id": "naven-boy",
+"name": "Naven",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "New",
+"tag": "drav-intl"
+},
+{
+"id": "shravan-boy",
+"name": "Shravan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "One who listens; the monsoon month",
+"tag": "drav-intl"
+},
+{
+"id": "sarav-boy",
+"name": "Sarav",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Short for Saravanan",
+"tag": "drav-intl"
+},
+{
+"id": "sumanth-boy",
+"name": "Sumanth",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Of good counsel",
+"tag": "drav-intl"
+},
+{
+"id": "suvan-boy",
+"name": "Suvan",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "The bright sky",
+"tag": "drav-intl"
+},
+{
+"id": "sivan-boy",
+"name": "Sivan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "Tamil form of Shiva",
+"tag": "drav-intl"
+},
+{
+"id": "senthan-boy",
+"name": "Senthan",
+"gender": "boy",
+"origin": "Dravidian / Tamil",
+"meaning": "The red one; of Murugan",
+"tag": "drav-intl"
+},
+{
+"id": "tavish-boy",
+"name": "Tavish",
+"gender": "boy",
+"origin": "Dravidian / Sanskrit",
+"meaning": "Strength; heaven",
+"tag": "drav-intl"
 }
 ];
